@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kullanım Kılavuzu — Atatürk Anadolu Lisesi Dijital Pano</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/kilavuz.css" />
+</head>
+<body>
+  <div class="guide-shell">
+    <!-- ==================== SOL SABİT İÇİNDEKİLER MENÜSÜ ==================== -->
+    <aside class="guide-sidebar" aria-label="Kılavuz İçindekiler">
+      <div class="guide-brand">
+        <div class="brand-logos">
+          <span class="logo-circle"><img src="assets/images/meb-logo.png" alt="MEB Logosu" /></span>
+          <span class="logo-oval"><img src="assets/images/okul-logo.svg" alt="Okul Logosu" /></span>
+        </div>
+        <div class="brand-meta">
+          <strong>Kullanım Kılavuzu</strong>
+          <span>Dijital Okul Panosu Rehberi</span>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <input
+          type="search"
+          id="guideSearchInput"
+          class="search-input"
+          placeholder="Kılavuzda ara (ör. Excel, MEB, PIN)..."
+          aria-label="Kılavuz içinde ara"
+        />
+        <button type="button" class="search-clear-btn hidden" id="guideSearchClear" aria-label="Aramayı temizle">&times;</button>
+      </div>
+      <div class="search-status hidden" id="guideSearchStatus"></div>
+
+      <nav class="toc-nav" id="tocNav">
+        <a href="#bolum-1" class="toc-link active"><span class="toc-num">1</span>Hızlı Başlangıç ve Mimari</a>
+        <a href="#bolum-2" class="toc-link"><span class="toc-num">2</span>Ana Pano Ekran Haritası</a>
+        <a href="#bolum-3" class="toc-link"><span class="toc-num">3</span>TV Kurulumu ve Otomatik Açılış</a>
+        <a href="#bolum-4" class="toc-link"><span class="toc-num">4</span>Yönetici Girişi ve PIN Güvenliği</a>
+        <a href="#bolum-5" class="toc-link"><span class="toc-num">5</span>Duyurular, Afişler ve MEB Web</a>
+        <a href="#bolum-6" class="toc-link"><span class="toc-num">6</span>Excel Güncelleme (Bilsa &amp; e-Okul)</a>
+        <a href="#bolum-7" class="toc-link"><span class="toc-num">7</span>Geri Sayım, Kayan Yazı &amp; Sözler</a>
+        <a href="#bolum-8" class="toc-link"><span class="toc-num">8</span>Başka Okula Uyarlama &amp; Tema</a>
+        <a href="#bolum-9" class="toc-link"><span class="toc-num">9</span>Test Saati, Kiosk &amp; Sorun Giderme</a>
+      </nav>
+
+      <div class="sidebar-note">
+        <strong>Atatürk Anadolu Lisesi</strong><br />
+        Ankara • 16:9 Koridor TV &amp; Akıllı Tahta Kiosk Paketi (2026–2027)
+      </div>
+    </aside>
+
+    <!-- ==================== SAĞ DOKÜMANTASYON ALANI ==================== -->
+    <div class="guide-main-wrap">
+      <!-- Üst Aksiyon Çubuğu -->
+      <header class="guide-topbar">
+        <div class="topbar-info">
+          <h1>Dijital Okul Panosu — Ayrıntılı Kullanım Kılavuzu</h1>
+          <p>Okul İdarecileri ve Öğretmenler İçin Adım Adım Görsel Rehber</p>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-primary" id="printGuideBtn">🖨️ Yazdır / PDF Kaydet</button>
+          <a href="admin.html" class="btn btn-secondary">⚙️ Yönetici Paneline Dön</a>
+          <a href="index.html" target="_blank" rel="noopener" class="btn btn-outline">📺 Canlı Panoyu Aç</a>
+        </div>
+      </header>
+
+      <main class="guide-content" id="guideContent">
+        <!-- Kapak Kartı -->
+        <section class="guide-hero">
+          <div>
+            <span class="hero-badge">Kurumsal Kiosk &amp; Yönetim Rehberi</span>
+            <h2>Kod Yazmadan 7/24 Çalışan Dijital Okul Panosu</h2>
+            <p>
+              Bu kılavuz; okul koridor TV'lerinde ve akıllı tahtalarda canlı ders programını, nöbetçileri,
+              doğum günlerini, günün sözünü, geri sayımları ve MEB okul web sitesindeki haber/duyuruları
+              tek tıkla yayınlamanız için gereken tüm adımları görsellerle anlatır.
+            </p>
+          </div>
+          <div class="hero-logos">
+            <span class="hero-logo-circle"><img src="assets/images/meb-logo.png" alt="MEB Logosu" /></span>
+            <span class="hero-logo-oval"><img src="assets/images/okul-logo.svg" alt="Okul Logosu" /></span>
+          </div>
+        </section>
+
+        <div class="no-search-match hidden" id="noSearchMatch">
+          Aradığınız ifadeyle eşleşen bir kılavuz bölümü bulunamadı. Farklı bir anahtar kelime deneyebilirsiniz.
+        </div>
+
+        <!-- ==================== BÖLÜM 1 ==================== -->
+        <section class="guide-section" id="bolum-1" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">1</span>
+            <div>
+              <h2>Hızlı Başlangıç ve Sistem Mimarisi</h2>
+              <p>Sistemin çalışma mantığı, proje dosyalarının görevleri ve zorunlu sunucu kuralı</p>
+            </div>
+          </div>
+
+          <p>
+            Dijital Okul Panosu, harici sunucu veya ücretli bulut aboneliği gerektirmeden doğrudan okul bilgisayarında
+            çalışan yerel bir web uygulamasıdır. Tüm ders programı, nöbet, doğum günü, duyuru ve ayar verileri proje
+            klasöründeki <code>data/</code> dizininde saklanır.
+          </p>
+
+          <!-- Mimari Akış Şeması -->
+          <div class="flow-diagram" aria-label="Sistem Veri Akış Şeması">
+            <div class="flow-node">
+              <div class="flow-node-head"><span class="pin-num">1</span> İçerik Kaynakları</div>
+              <p>
+                • Bilsa &amp; e-Okul Excel dosyaları<br />
+                • <code>*.meb.k12.tr</code> okul web sitesi<br />
+                • Yönetici Paneli (<code>admin.html</code>)
+              </p>
+            </div>
+            <div class="flow-arrow">➔</div>
+            <div class="flow-node">
+              <div class="flow-node-head"><span class="pin-num">2</span> Yerel Pano Sunucusu</div>
+              <p>
+                • <code>pano_sunucu.py</code> (Port <strong>8080</strong>)<br />
+                • Excel → JSON dönüştürme<br />
+                • PIN güvenliği &amp; MEB haber çekici
+              </p>
+            </div>
+            <div class="flow-arrow">➔</div>
+            <div class="flow-node">
+              <div class="flow-node-head"><span class="pin-num">3</span> Canlı Koridor TV / Tahta</div>
+              <p>
+                • 16:9 Tam Ekran Kiosk (<code>index.html</code>)<br />
+                • 60 sn'de bir sessiz otomatik güncelleme<br />
+                • Çevrimdışı çalışma &amp; ekran koruması
+              </p>
+            </div>
+          </div>
+
+          <h3>Proje Dosyaları ve Görevleri</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table">
+              <thead>
+                <tr>
+                  <th>Dosya / Klasör</th>
+                  <th>Ne İşe Yarar?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>baslat_kiosk.bat</code></td>
+                  <td><strong>Okul TV bilgisayarı için tek tıkla başlatıcı:</strong> Sunucuyu arka planda başlatır ve Chrome/Edge'i tam ekran Kiosk modunda açar.</td>
+                </tr>
+                <tr>
+                  <td><code>baslat_sunucu.bat</code></td>
+                  <td>Yalnızca sunucuyu konsol penceresinde açar; ağdaki diğer bilgisayarların bağlanabileceği <code>http://192.168.x.x:8080</code> IP adresini gösterir.</td>
+                </tr>
+                <tr>
+                  <td><code>durdur_pano.bat</code></td>
+                  <td>Arka planda 8080 portunda çalışan pano sunucusunu güvenle kapatır.</td>
+                </tr>
+                <tr>
+                  <td><code>verileri_guncelle.bat</code></td>
+                  <td>Excel klasörlerindeki dosyaları panel açmadan doğrudan JSON'a çevirmek için yardımcı kısayoldur.</td>
+                </tr>
+                <tr>
+                  <td><code>kurulum.bat</code></td>
+                  <td><strong>Yeni okul bilgisayarı için tek tıkla paket kurucu:</strong> Python kurulumunu kontrol eder ve <code>requirements.txt</code> içindeki Excel paketlerini (<code>pandas</code>, <code>xlrd</code>, <code>openpyxl</code>) otomatik kurar.</td>
+                </tr>
+                <tr>
+                  <td><code>pano_sunucu.py</code></td>
+                  <td>Panoyu, Yönetici Paneli API'sini ve MEB haber çekicisini çalıştıran, ek paket gerektirmeyen saf Python sunucusudur.</td>
+                </tr>
+                <tr>
+                  <td><code>data/</code> klasörü</td>
+                  <td>Tüm canlı verilerin (<code>schedule.json</code>, <code>duties.json</code>, <code>birthdays.json</code>, <code>books.json</code>, <code>announcements.json</code>, <code>countdowns.json</code>, <code>special-days.json</code>, <code>ticker.json</code>, <code>quotes.json</code>, <code>settings.json</code>, <code>auth.json</code>) saklandığı klasördür.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout callout-danger">
+            <span class="callout-icon">🚨</span>
+            <div>
+              <strong>KRİTİK UYARI: Neden Mutlaka http://localhost:8080 Kullanmalısınız?</strong>
+              <code>index.html</code> veya <code>admin.html</code> dosyalarına doğrudan çift tıklayıp (<code>file://</code>) ya da VS Code Live Server (<code>:5500</code>) gibi statik önizleme sunucularıyla açarsanız <strong>HTTP 405 / bağlantı hatası</strong> alırsınız; şifre girişi, veri kaydetme ve MEB haber çekme çalışmaz. Her zaman <code>baslat_kiosk.bat</code> veya <code>baslat_sunucu.bat</code> üzerinden <strong>8080</strong> portunu kullanın.
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 2 ==================== -->
+        <section class="guide-section" id="bolum-2" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">2</span>
+            <div>
+              <h2>Ana Pano Ekran Haritası (16:9 Bento Grid)</h2>
+              <p>Koridor ekranındaki 8 temel bölgenin görsel şeması ve çalışma kuralları</p>
+            </div>
+          </div>
+
+          <!-- Birebir Minyatür 16:9 Bento Grid Ekran Şeması -->
+          <div class="mock-screen" aria-label="16:9 Dijital Pano Ekran Haritası">
+            <div class="mock-topbar">
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span class="pin-num">1</span>
+                <span class="logo-circle" style="width:26px;height:26px;"><img src="assets/images/meb-logo.png" alt="" /></span>
+                <div style="min-width:0;">
+                  <div style="font-size:11px;font-weight:800;">ATATÜRK ANADOLU LİSESİ</div>
+                  <div style="font-size:9px;color:#38BDF8;">T.C. MİLLÎ EĞİTİM BAKANLIĞI • ANKARA</div>
+                </div>
+                <span class="logo-oval" style="width:20px;height:26px;"><img src="assets/images/okul-logo.svg" alt="" /></span>
+              </div>
+
+              <div style="display:flex; align-items:center; justify-content:space-between; background:rgba(9,14,26,0.6); border:1px solid rgba(16,185,129,0.4); border-radius:8px; padding:6px 10px;">
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span class="pin-num">2</span>
+                  <span class="mock-green-pill">3. DERS</span>
+                  <span style="font-size:10px;color:#CBD5E1;">10:15 – 10:55</span>
+                </div>
+                <strong style="font-size:14px;">24:18</strong>
+              </div>
+
+              <div style="display:flex; align-items:center; justify-content:flex-end; gap:8px;">
+                <span style="font-size:10px;color:#7DD3FC;">⛅ 6°C Ankara</span>
+                <strong style="font-size:15px;">10:30:42</strong>
+                <span class="pin-num">3</span>
+              </div>
+            </div>
+
+            <div class="mock-bento">
+              <div class="mock-zone">
+                <div class="mock-zone-top">
+                  <span><span class="pin-num">4</span> Şu An Dersler (32%)</span>
+                  <span style="font-size:9.5px;color:#94A3B8;">Sayfa 1/3</span>
+                </div>
+                <div class="mock-mini-text">
+                  <strong>9-A:</strong> Matematik • Öğretmen<br />
+                  <em>Sonraki (4. Ders): Fizik</em><br /><br />
+                  22 şube her sayfada 8 kart olarak 8 saniyede bir otomatik döner.
+                </div>
+              </div>
+
+              <div class="mock-col-stack">
+                <div class="mock-zone" style="flex:1.6;">
+                  <div class="mock-zone-top">
+                    <span><span class="pin-num">5</span> Okul Duyuruları &amp; Afiş Vitrini (40%)</span>
+                  </div>
+                  <div class="mock-mini-text">
+                    Metin, Görsel+Metin (Split) ve Tam Afiş (Poster) slaytları; MEB web sitesinden çekilen görsellerle temiz görünüm.
+                  </div>
+                </div>
+                <div class="mock-zone" style="flex:1;">
+                  <div class="mock-zone-top">
+                    <span><span class="pin-num">6</span> Önemli Günler &amp; Geri Sayım</span>
+                  </div>
+                  <div class="mock-mini-text">
+                    3 yaklaşan hedef (ör. Karne, Ara Tatil ve <strong>SABİT YKS 2027</strong>). Tarihi geçen kart otomatik kalkar.
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-col-stack">
+                <div class="mock-zone" style="flex:1.3;">
+                  <div class="mock-zone-top">
+                    <span><span class="pin-num">7</span> Bugünün Nöbetçileri ↔ 📚 Kitap Tavsiyesi</span>
+                  </div>
+                  <div class="mock-mini-text">
+                    Nöbetçi Müdür Yrd. ve kat nöbetçileri; her 10 sn'de bir tam kart olarak <strong>Bugünün Kitap Tavsiyesi</strong> ekranıyla dönüşür.
+                  </div>
+                </div>
+                <div class="mock-zone" style="flex:1; border-color:rgba(245,158,11,0.38);">
+                  <div class="mock-zone-top">
+                    <span style="color:#FDE68A;">🎂 Doğum Günü ↔ ❝ Günün Sözü</span>
+                  </div>
+                  <div class="mock-mini-text">
+                    Her 10 saniyede bir doğum günü olan öğrencilerle Günün Sözü dönüşümlü gösterilir.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mock-footer">
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span class="pin-num">8</span>
+                <span class="mock-red-pill">SON DAKİKA • DUYURU</span>
+                <span>Kesintisiz kayan duyuru bandı...</span>
+              </div>
+              <span style="font-size:12px;">[ ⛶ Tam Ekran ] &nbsp; [ ⚙ Yönetici ]</span>
+            </div>
+          </div>
+
+          <div class="map-legend-grid">
+            <div class="legend-item">
+              <span class="pin-num">1</span>
+              <div>
+                <strong>Kurumsal Logolar &amp; Okul Adı</strong>
+                <p>Dairesel MEB mührü, okul başlığı, bakanlık/il alt başlığı ve oval okul logosu. Tamamı Yönetici Panelinden değiştirilebilir.</p>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="pin-num">2</span>
+              <div>
+                <strong>Akıllı Zil ve Ders Sayacı</strong>
+                <p>Ders başlangıç/bitiş saatleri yüklenen Bilsa ders programı Excel'inden otomatik okunur (ör. <strong>Pzt–Per:</strong> 08:25–15:45, <strong>Cuma:</strong> 08:25–15:55). 25 dakika ve üzeri boşluklar otomatik <strong>ÖĞLE ARASI</strong> sayılır; hafta sonu ve akşamları bir sonraki ilk derse geri sayar.</p>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="pin-num">3</span>
+              <div>
+                <strong>Saat, Hava Durumu &amp; Gizli Test Saati</strong>
+                <p>Canlı saat, Türkçe tarih, Open-Meteo canlı şehir hava durumu ve en sağda test amaçlı gizli saat simgesi (🕒).</p>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="pin-num">4</span>
+              <div>
+                <strong>Şu An Dersler (22 Şube)</strong>
+                <p>8'li sayfalar halinde otomatik döner. Blok derslerde aynı dersi tekrar etmek yerine blok sonrasındaki bir sonraki farklı dersi gösterir; 8. derste "Gün Sonu" yazar.</p>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="pin-num">5</span>
+              <div>
+                <strong>Okul Duyuruları &amp; Afiş Vitrini</strong>
+                <p>Zaman ayarlı metin, görsel+metin (split) ve tam afiş (poster) slaytları. Görseller ve metinler geniş, okunaklı kart düzeninde sunulur.</p>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="pin-num">6</span>
+              <div>
+                <strong>Önemli Günler &amp; Geri Sayım</strong>
+                <p>En fazla 3 kart gösterir. Tarihi geçen etkinlik otomatik düşer; <strong>Sabit (Pinned)</strong> işaretlenen YKS gibi hedefler her zaman ekranda kalır.</p>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="pin-num">7</span>
+              <div>
+                <strong>Bugünün Nöbetçileri ↔ Bugünün Kitap Tavsiyesi + Doğum Günü / Günün Sözü</strong>
+                <p>Sağ üst kartta günlük nöbetçi müdür yardımcısı ve kat nöbetçileri, belirlenen sürede (varsayılan 10 sn) tek parça sade <strong>Bugünün Kitap Tavsiyesi</strong> ekranıyla dönüşür (sağ üstteki <code>••</code> noktalarıyla anında değiştirilebilir); altta o gün doğan öğrencilerle dönüşümlü "Günün Sözü" kartı yer alır.</p>
+              </div>
+            </div>
+            <div class="legend-item">
+              <span class="pin-num">8</span>
+              <div>
+                <strong>Alt Kayan Yazı, Tam Ekran &amp; Yönetim</strong>
+                <p>Kayan duyuru bandı (altın vurgulu önemli mesajlarla), sağda Tam Ekran (<kbd>F11</kbd> / <code>⛶</code>) ve Yönetici Paneli (<code>⚙</code>) butonları.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 3 ==================== -->
+        <section class="guide-section" id="bolum-3" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">3</span>
+            <div>
+              <h2>TV / Koridor Bilgisayarında Kurulum &amp; Otomatik Başlatma</h2>
+              <p>Tek tıkla Kiosk başlatma, Windows başlangıcına ekleme ve ağdan uzaktan yönetim</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="sub-card">
+              <h4>📺 Koridor TV'sinde Tek Tıkla Başlatma</h4>
+              <div class="step-list">
+                <div class="step-row">
+                  <span class="pin-num">1</span>
+                  <p>Proje klasöründeki <code>baslat_kiosk.bat</code> dosyasına çift tıklayın.</p>
+                </div>
+                <div class="step-row">
+                  <span class="pin-num">2</span>
+                  <p>Script önce 8080 portunda sunucuyu arka planda başlatır, ardından Chrome veya Edge'i adres çubuksuz <strong>Tam Ekran Kiosk</strong> modunda açar.</p>
+                </div>
+                <div class="step-row">
+                  <span class="pin-num">3</span>
+                  <p>Kiosk ekranından çıkmak için <kbd>Alt</kbd> + <kbd>F4</kbd> tuşlarına basın; sunucuyu kapatmak için <code>durdur_pano.bat</code> çalıştırın.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="sub-card">
+              <h4>⚡ Bilgisayar Açılınca Otomatik Başlatma</h4>
+              <div class="step-list">
+                <div class="step-row">
+                  <span class="pin-num">1</span>
+                  <p><code>baslat_kiosk.bat</code> dosyasına sağ tıklayın → <strong>Kısayol oluştur</strong> seçin.</p>
+                </div>
+                <div class="step-row">
+                  <span class="pin-num">2</span>
+                  <p>Klavyede <kbd>Win</kbd> + <kbd>R</kbd> tuşlarına basın, kutuya <code>shell:startup</code> yazıp <kbd>Enter</kbd>'a basın.</p>
+                </div>
+                <div class="step-row">
+                  <span class="pin-num">3</span>
+                  <p>Oluşturduğunuz kısayolu açılan <strong>Başlangıç (Startup)</strong> klasörüne taşıyın. Elektrik kesilse bile bilgisayar açıldığında pano kendiliğinden başlar.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="callout callout-tip">
+            <span class="callout-icon">🌐</span>
+            <div>
+              <strong>İdare Odasından veya Telefondan Uzaktan Yönetim (Aynı Okul Ağı)</strong>
+              Koridor bilgisayarı çalışırken, aynı okul ağına (Wi-Fi / kablolu LAN) bağlı başka bir bilgisayardan veya telefondan tarayıcıya <code>http://&lt;SUNUCU-IP&gt;:8080/admin.html</code> (IP adresini <code>baslat_sunucu.bat</code> ekranında veya Yönetici Panelinin sol altındaki <strong>TV / Koridor Ağ Adresi</strong> kutusunda görebilirsiniz) yazarak TV'nin yanına gitmeden duyuru, afiş ve Excel yükleyebilirsiniz.
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 4 ==================== -->
+        <section class="guide-section" id="bolum-4" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">4</span>
+            <div>
+              <h2>Yönetici Paneli Girişi &amp; PIN Güvenliği</h2>
+              <p>Güvenli oturum açma, PIN değiştirme ve unutulan PIN'i sıfırlama rehberi</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="sub-card">
+              <h4>🔐 Giriş ve PIN Değiştirme</h4>
+              <ul>
+                <li>Ana panoda sağ alttaki <strong>⚙</strong> ikonuna tıklayın veya <code>http://localhost:8080/admin.html</code> adresini açın.</li>
+                <li>İlk kurulum varsayılan PIN kodu <code>1234</code>'tür (kurulum sırasında değiştirilmişse güncel PIN'inizi girin).</li>
+                <li>Oturumunuz <strong>24 saat</strong> boyunca geçerlidir ve yalnızca tarayıcı oturumunda güvenli token ile tutulur.</li>
+                <li>PIN değiştirmek için <strong>Ayarlar &amp; Güvenlik → Yönetici PIN Güvenliği</strong> kutusundan mevcut PIN ve yeni PIN'i (en az 4 karakter) kaydedin.</li>
+              </ul>
+            </div>
+
+            <div class="sub-card">
+              <h4>🛠️ PIN Unutulursa Kurtarma Rehberi</h4>
+              <p>PIN kodu sunucuda tuzlanmış SHA-256 özetiyle saklandığı için dışarıdan okunamaz. PIN'i unutursanız şu 3 adımla güvenle sıfırlayabilirsiniz:</p>
+              <ol>
+                <li><code>durdur_pano.bat</code> ile sunucuyu durdurun.</li>
+                <li>Proje klasöründeki <code>data/auth.json</code> dosyasını silin (diğer verileriniz etkilenmez).</li>
+                <li><code>baslat_kiosk.bat</code> veya <code>baslat_sunucu.bat</code> ile sunucuyu yeniden açın; PIN otomatik olarak <code>1234</code>'e sıfırlanır.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 5 ==================== -->
+        <section class="guide-section" id="bolum-5" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">5</span>
+            <div>
+              <h2>Duyurular, Afişler &amp; MEB Okul Web Sitesi Entegrasyonu</h2>
+              <p>3 farklı slayt düzeni, kategori renkleri ve tek tıkla MEB haber çekme</p>
+            </div>
+          </div>
+
+          <h3>3 Duyuru Düzeninin Görsel Karşılaştırması</h3>
+          <div class="grid-3">
+            <div class="sub-card">
+              <h4>📄 1. Metin Duyurusu (text)</h4>
+              <div class="layout-demo-box">
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <span class="cat-pill cat-onemli" style="font-size:9px;padding:2px 7px;">ÖNEMLİ</span>
+                  <span style="font-size:9px;color:#94A3B8;">30 Aralık 2026</span>
+                </div>
+                <div>
+                  <div style="font-size:12px;font-weight:800;color:#F8FAFC;">Ortak Yazılı Sınav Takvimi</div>
+                  <div style="font-size:9.5px;color:#CBD5E1;margin-top:3px;">Metin odaklı resmi duyuru ve alt bilgi etiketleri.</div>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;font-size:9px;color:#38BDF8;">
+                  <span>Okul İdaresi</span>
+                  <span style="color:#94A3B8;">Ankara</span>
+                </div>
+              </div>
+              <p style="font-size:12.5px;">Görseli olmayan yazılı duyurular, sınav tarihleri ve resmi bilgilendirmeler için idealdir.</p>
+            </div>
+
+            <div class="sub-card">
+              <h4>🖼️ 2. Görsel + Metin (split)</h4>
+              <div class="layout-demo-box">
+                <div class="demo-split">
+                  <img src="assets/images/posters/tubitak-bilim-fuari.svg" alt="Split Örnek" />
+                  <div style="display:flex;flex-direction:column;justify-content:space-between;min-width:0;">
+                    <span class="cat-pill cat-haber" style="font-size:8.5px;padding:2px 6px;align-self:flex-start;">HABER</span>
+                    <div style="font-size:10.5px;font-weight:800;line-height:1.2;">Okul Etkinliği Başlığı ve Kısa Özet...</div>
+                    <div style="display:flex;justify-content:space-between;align-items:center;">
+                      <span style="font-size:8.5px;color:#38BDF8;">Okul Web Sitesi</span>
+                      <span style="font-size:8.5px;color:#94A3B8;">meb.k12.tr</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p style="font-size:12.5px;">MEB web sitesinden çekilen haberler otomatik bu düzeni kullanır: solda fotoğraf, sağda başlık ve özet metin.</p>
+            </div>
+
+            <div class="sub-card">
+              <h4>🎨 3. Tam Afiş (poster)</h4>
+              <div class="layout-demo-box demo-poster-wrap">
+                <img src="assets/images/posters/kariyer-gunleri-afis.svg" alt="Poster Örnek" class="demo-poster-img" />
+                <div class="demo-poster-caption">
+                  <div style="font-size:10px;font-weight:800;color:#F8FAFC;">Kariyer Günleri Afişi</div>
+                </div>
+              </div>
+              <p style="font-size:12.5px;">Hazır Canva/Photoshop afişleri için görseli tam alanda bozulmadan gösterir; altta ince başlık şeridi bulunur.</p>
+            </div>
+          </div>
+
+          <h3>Kategori Renkleri ve Zamanlama</h3>
+          <div class="cat-badges-row">
+            <span class="cat-pill cat-onemli">ÖNEMLİ (Acil / Sınav)</span>
+            <span class="cat-pill cat-haber">HABER (Okul Haberleri)</span>
+            <span class="cat-pill cat-etkinlik">ETKİNLİK (Proje / Fuar)</span>
+            <span class="cat-pill cat-basari">BAŞARI (Derece / Ödül)</span>
+            <span class="cat-pill cat-duyuru">DUYURU (Genel Bilgilendirme)</span>
+          </div>
+          <p>
+            Her duyuruya opsiyonel <strong>Yayın Başlangıç</strong> (<code>startDate</code>) ve <strong>Yayın Bitiş</strong>
+            (<code>endDate</code>) tarihi verebilirsiniz. Bitiş tarihi geçen duyuru TV ekranından otomatik olarak kalkar.
+          </p>
+
+          <h3>🌐 MEB Okul Web Sitesinden (*.meb.k12.tr) Tek Tıkla İçerik Çekme</h3>
+          <div class="grid-2">
+            <div class="sub-card">
+              <h4>Yöntem A — Toplu Haber / Duyuru Tarama</h4>
+              <ol>
+                <li><strong>Duyurular &amp; Afişler</strong> sekmesinde üstteki <strong>MEB Okul Web Sitesinden İçerik Çek</strong> kartını açın.</li>
+                <li><strong>📰 Haberleri Tara</strong> veya <strong>📣 Duyuruları Tara</strong> butonuna basın.</li>
+                <li>Listelenen güncel içeriklerden beğendiğinizin yanındaki <strong>Panoya Ekle</strong> butonuna tıklayın.</li>
+                <li>Başlık, özet, tarih ve fotoğraf (yerel diske indirilir) otomatik olarak panoya yayınlanır; kaynak web linki aynı haberin tekrar eklenmesini önlemek için arka planda saklanır.</li>
+              </ol>
+            </div>
+
+            <div class="sub-card">
+              <h4>Yöntem B — Tekil Linkten Otomatik Doldurma</h4>
+              <ol>
+                <li>Okul web sitesindeki herhangi bir haber veya duyurunun adresini (URL) kopyalayın.</li>
+                <li>Sağdaki formun üstündeki <strong>🔗 Tekil MEB Linkinden Otomatik Doldur</strong> kutusuna yapıştırıp <strong>Linkten Çek</strong>'e basın.</li>
+                <li>Tüm alanlar ve fotoğraf önizlemesi otomatik dolar; isterseniz metni kısaltıp <strong>Duyuruyu Kaydet ve Yayınla</strong>'ya basın.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 6 ==================== -->
+        <section class="guide-section" id="bolum-6" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">6</span>
+            <div>
+              <h2>Excel Dosyalarıyla Veri Güncelleme (Bilsa, e-Okul &amp; Kitap Listesi)</h2>
+              <p>Ders programı, nöbet listesi, doğum günü ve kitap okuma listesi verilerinin hatasız içe aktarımı</p>
+            </div>
+          </div>
+
+          <p>
+            Ders programı, nöbet çizelgesi, öğrenci listesi veya okul kitap okuma listesi değiştiğinde <strong>Excel &amp; Senkronizasyon</strong>
+            sekmesinden ilgili Excel dosyasını seçip <strong>Yükle ve Güncelle</strong> butonuna basmanız yeterlidir.
+            Sistem eski Excel dosyasını otomatik olarak o klasörün içindeki <code>backups/</code> dizinine yedekler ve
+            yeni verileri saniyeler içinde canlı panoya yansıtır.
+          </p>
+
+          <div class="grid-2">
+            <div class="sub-card">
+              <h4>📚 1. Sınıfların Ders Programı</h4>
+              <div class="callout callout-warn" style="padding:9px 11px;font-size:12px;">
+                <span>⚠️</span>
+                <div><strong>Kaynak Formatı:</strong> Bilsa Haftalık Ders Dağıtımından Excel (<code>.xls</code> / <code>.xlsx</code>) olarak indirin.</div>
+              </div>
+              <p style="font-size:12.5px;">Tüm şubelerin 5 günlük 8 derslik programı, zil saatleri ve alttaki lejant tablosundan tam öğretmen/ders adları Türkçe karakter kuralıyla otomatik okunur.</p>
+            </div>
+
+            <div class="sub-card">
+              <h4>🛡️ 2. Haftalık Nöbet Çizelgesi</h4>
+              <div class="callout callout-warn" style="padding:9px 11px;font-size:12px;">
+                <span>⚠️</span>
+                <div><strong>Kaynak Formatı:</strong> Bilsa Haftalık Ders Dağıtımından Excel (<code>.xls</code> / <code>.xlsx</code>) olarak indirin.</div>
+              </div>
+              <p style="font-size:12.5px;">Pazartesi–Cuma günleri için Nöbetçi Müdür Yardımcısı ve Bahçe, Zemin, 1., 2., 3. Kat nöbetçi öğretmenleri otomatik ayrıştırılır.</p>
+            </div>
+
+            <div class="sub-card">
+              <h4>🎂 3. e-Okul Doğum Tarihi Listesi</h4>
+              <div class="callout callout-warn" style="padding:9px 11px;font-size:12px;">
+                <span>⚠️</span>
+                <div><strong>Kaynak Formatı:</strong> e-Okul → Raporlar → Sınıf Listesi ekranından mutlaka <strong>"Sadece Veri (Excel)"</strong> olarak indirin.</div>
+              </div>
+              <p style="font-size:12.5px;">Tüm şubelerdeki öğrencilerin ad, soyad, şube ve doğum günü/ayı okunur; her gün yalnızca o gün doğan öğrenciler ekranda kutlanır.</p>
+            </div>
+
+            <div class="sub-card">
+              <h4>📖 4. Kitap Okuma Listesi</h4>
+              <div class="callout callout-warn" style="padding:9px 11px;font-size:12px;">
+                <span>⚠️</span>
+                <div><strong>Kaynak Formatı:</strong> Sütunlar <code>Sıra No</code>, <code>Kitap İsmi</code>, <code>Yazar İsmi</code>, <code>Yayınevi</code> şeklinde Excel (<code>.xlsx</code> / <code>.xls</code>) olmalıdır.</div>
+              </div>
+              <p style="font-size:12.5px;"><code>Kitap Listesi/</code> klasöründen okunur; büyük harfli yayınevi kayıtları Türkçe başlık biçimine temizlenerek <code>data/books.json</code> üretilir ve yılın gününe göre her gün 1 kitap önerilir.</p>
+            </div>
+          </div>
+
+          <div class="callout callout-tip">
+            <span class="callout-icon">💡</span>
+            <div>
+              <strong>İpucu — Çevrimdışı Hızlı Senkronizasyon</strong>
+              Excel dosyasını doğrudan klasörüne (<code>sinifların ders programi</code>, <code>nobet</code>, <code>doğum tarihi ve yas</code> veya <code>Kitap Listesi</code>) kopyaladıysanız, paneldeki <strong>Mevcut Excel Dosyalarından Şimdi Güncelle</strong> butonuna veya masaüstündeki <code>verileri_guncelle.bat</code> dosyasına tıklayarak verileri anında yenileyebilirsiniz.
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 7 ==================== -->
+        <section class="guide-section" id="bolum-7" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">7</span>
+            <div>
+              <h2>Geri Sayım Sayaçları, Kayan Yazı &amp; Günün Sözü</h2>
+              <p>Sabitleme (pin), akış hızı, vurgulama ve dönüşümlü özdeyiş modları</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="sub-card">
+              <h4>⏳ Geri Sayım &amp; Sabitleme</h4>
+              <ul>
+                <li>Ekranda aynı anda en fazla <strong>3 kart</strong> görünür.</li>
+                <li>Tarihi geçen (0'ın altına düşen) etkinlikler otomatik gizlenir; yerini sıradaki yaklaşan tarih alır.</li>
+                <li><strong>📌 Ana Ekrana Sabitle:</strong> YKS gibi uzak ama kritik bir hedefi sabitlerseniz, tarihi gelene kadar 3 kart arasında daima görünür kalır.</li>
+                <li>Hedef gün geldiğinde parlak <strong>BUGÜN!</strong> rozeti çıkar; son 7 günde hafif nabız vurgusu yanar.</li>
+              </ul>
+            </div>
+
+            <div class="sub-card">
+              <h4>📰 Kayan Yazı Bandı</h4>
+              <ul>
+                <li>Alt bantta kesintisiz dönen kısa duyurular ekleyip sıralayabilirsiniz.</li>
+                <li><strong>⭐ Vurgulu</strong> seçilen satırlar altın sarısı renkte öne çıkar.</li>
+                <li><strong>Akış Hızı</strong> kaydırıcısıyla (20 sn Hızlı ↔ 70 sn Yavaş) koridor uzunluğuna en uygun okuma hızını seçin.</li>
+              </ul>
+            </div>
+
+            <div class="sub-card">
+              <h4>💬 Günün Sözü Modları</h4>
+              <ul>
+                <li><strong>Doğum Günü ile Dönüşümlü (Önerilen):</strong> Doğum günü olan günlerde bile her 10 saniyede bir Doğum Günü ile Günün Sözü yumuşak geçişle dönüşür.</li>
+                <li><strong>Sadece Doğum Günü Yoksa:</strong> Yalnızca doğum günü olmayan günlerde Günün Sözü çıkar.</li>
+                <li><strong>Her Zaman Günün Sözü:</strong> Kart sürekli seçkin özdeyişleri gösterir.</li>
+              </ul>
+            </div>
+
+            <div class="sub-card">
+              <h4>📚 Bugünün Kitap Tavsiyesi Modları</h4>
+              <ul>
+                <li><strong>Nöbetçiler ile Dönüşümlü (Önerilen):</strong> Sağ üst kartta her 10 saniyede bir <em>Bugünün Nöbetçileri</em> ile tek parça <em>Bugünün Kitap Tavsiyesi</em> ekranı yumuşak geçişle dönüşür.</li>
+                <li><strong>Sadece Hafta Sonu Göster:</strong> Hafta içi yalnızca nöbetçiler görünür; hafta sonu o günün kitap önerisi gösterilir.</li>
+                <li><strong>Kapalı:</strong> Sağ üst kartta yalnızca nöbetçiler listelenir.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 8 ==================== -->
+        <section class="guide-section" id="bolum-8" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">8</span>
+            <div>
+              <h2>Başka Bir Okula Uyarlama &amp; Görünüm Ayarları</h2>
+              <p>Sistemi 5 dakika içinde herhangi bir MEB okuluna uyarlama adımları</p>
+            </div>
+          </div>
+
+          <p>
+            Bu dijital pano mimarisi tek bir okula sabit değildir. <strong>Ayarlar &amp; Güvenlik</strong> sekmesinden
+            tek satır kod değiştirmeden herhangi bir MEB okuluna uyarlanabilir:
+          </p>
+
+          <div class="step-list">
+            <div class="step-row">
+              <span class="pin-num">1</span>
+              <p><strong>Okul Kimliği ve Hava Durumu Konumu:</strong> Okul Adı, Alt Başlık (ör. <code>T.C. MİLLÎ EĞİTİM BAKANLIĞI • ANKARA</code>), Şehir adı ve Enlem/Boylam koordinatlarını girin.</p>
+            </div>
+            <div class="step-row">
+              <span class="pin-num">2</span>
+              <p><strong>Kurumsal Logoları Yükleyin:</strong> Sağdaki <em>Kurumsal Logolar</em> kartından yeni Okul Logosu veya MEB Logosunu seçin (önerilen: <code>PNG</code>, <code>JPG</code>, <code>WEBP</code>, <code>SVG</code>, maks. 5 MB). Önceki logolar otomatik yedeklenir.</p>
+            </div>
+            <div class="step-row">
+              <span class="pin-num">3</span>
+              <p><strong>Okulun MEB Web Adreslerini Kaydedin:</strong> Yeni okulun <code>*.meb.k12.tr</code> Haberler ve Duyurular liste linklerini kaydedip haber çekiciyi anında kullanın.</p>
+            </div>
+          </div>
+
+          <h3>Koyu ve Açık (Gündüz) Tema Seçimi</h3>
+          <div class="grid-2">
+            <div class="theme-compare-card theme-dark-sample">
+              <strong>🌙 Koyu Kurumsal Tema (dark — Varsayılan)</strong>
+              <p style="font-size:13px;color:#CBD5E1;">Loş veya iç mekan koridorlarda yüksek kontrast sağlar, göz yormaz ve TV enerji tüketimini düşürür.</p>
+            </div>
+            <div class="theme-compare-card theme-light-sample">
+              <strong>☀️ Açık / Gündüz Teması (light)</strong>
+              <p style="font-size:13px;">Doğrudan güneş ışığı alan parlak koridorlarda cam yansımasını azaltarak okunabilirliği artırır.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== BÖLÜM 9 ==================== -->
+        <section class="guide-section" id="bolum-9" data-section>
+          <div class="section-head">
+            <span class="section-num-badge">9</span>
+            <div>
+              <h2>Test Saati Simülatörü, 7/24 Kiosk Özellikleri &amp; Sorun Giderme</h2>
+              <p>Akşam/tatilde ders anı testi, çevrimdışı dayanıklılık ve sık sorulan sorular</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="sub-card">
+              <h4>🕒 Gizli Test Saati Simülatörü</h4>
+              <p>Akşam veya hafta sonu okul dışındayken ders saatlerini, Cuma öğle arasını veya başka bir tarihteki doğum gününü test etmek için:</p>
+              <ul>
+                <li>Ana panoda sağ üstteki saatin hemen yanındaki küçük saat ikonuna (<strong>🕒</strong>) tıklayıp hazır senaryo veya özel tarih/saat seçin.</li>
+                <li>Veya adres çubuğuna doğrudan parametre ekleyin:<br /><code>http://localhost:8080/?testDate=2026-12-30&amp;testTime=10:25</code></li>
+              </ul>
+            </div>
+
+            <div class="sub-card">
+              <h4>🛡️ 7/24 TV Koruma &amp; Çevrimdışı Dayanıklılık</h4>
+              <ul>
+                <li><strong>İnternet Kesilirse:</strong> Dersler, nöbetçiler, doğum günleri, duyurular ve indirilen MEB fotoğrafları yerel sunucudan kesintisiz çalışmaya devam eder; hava durumu son 6 saatlik önbellekten gösterilir.</li>
+                <li><strong>Ekran Yanma (Burn-in) Koruması:</strong> Her 15 dakikada bir ekran ±2 piksel gözle fark edilmeyen mikro kaydırma yapar.</li>
+                <li><strong>Kiosk Konforu:</strong> Tam ekranda 5 saniye hareketsiz kalan fare imleci gizlenir ve Wake Lock API ile ekranın uykuya geçmesi önlenir.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>Sık Karşılaşılan Sorunlar ve Çözümleri (SSS)</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table">
+              <thead>
+                <tr>
+                  <th style="width:36%;">Karşılaşılan Sorun</th>
+                  <th>Kesin Çözüm</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>HTTP 405 hatası veriyor veya PIN şifresi kabul etmiyor</strong></td>
+                  <td>Sayfa yanlış porttan (ör. Live Server <code>:5500</code>) veya <code>file://</code> üzerinden açılmıştır. <code>baslat_sunucu.bat</code> çalıştırıp mutlaka <code>http://localhost:8080/admin.html</code> adresini açın.</td>
+                </tr>
+                <tr>
+                  <td><strong>Excel yüklendi ama veriler değişmedi veya eksik görünüyor</strong></td>
+                  <td>Ders programı ve nöbet dosyalarının <strong>Bilsa Haftalık Ders Dağıtımından</strong>, doğum tarihi listesinin ise e-Okul'dan <strong>"Sadece Veri (Excel)"</strong> seçeneğiyle indirildiğini doğrulayın ve işlem günlüğü (log) kutusundaki mesajı kontrol edin.</td>
+                </tr>
+                <tr>
+                  <td><strong>MEB sitesinden görsel çekilmedi</strong></td>
+                  <td>Okul bilgisayarının internet bağlantısını ve yapıştırılan linkin doğruluğunu kontrol edin. İsterseniz görseli kaydedip formdaki <em>Afiş / Görsel</em> alanından elle sürükleyip bırakabilirsiniz.</td>
+                </tr>
+                <tr>
+                  <td><strong>Değişiklikler koridor TV ekranına hemen yansımadı</strong></td>
+                  <td>Canlı pano, Ayarlar sekmesindeki <strong>Otomatik Veri Yenileme</strong> süresi (varsayılan <code>60 sn</code>) dolduğunda sayfa yenilenmeden sessizce kendini günceller. Anında görmek için tarayıcıda <kbd>F5</kbd> yapabilirsiniz.</td>
+                </tr>
+                <tr>
+                  <td><strong>Port 8080 zaten kullanılıyor uyarısı</strong></td>
+                  <td>Önce <code>durdur_pano.bat</code> dosyasını çalıştırıp eski sunucuyu kapatın, ardından <code>baslat_kiosk.bat</code> ile tekrar başlatın.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Kılavuz Etkileşimleri: İçindekiler Scroll-Spy, Canlı Arama ve Yazdırma -->
+  <script>
+    (function initGuideInteractions() {
+      'use strict';
+
+      const searchInput = document.getElementById('guideSearchInput');
+      const searchClear = document.getElementById('guideSearchClear');
+      const searchStatus = document.getElementById('guideSearchStatus');
+      const noMatchBox = document.getElementById('noSearchMatch');
+      const sections = Array.from(document.querySelectorAll('[data-section]'));
+      const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+      const printBtn = document.getElementById('printGuideBtn');
+
+      // Yazdır / PDF Kaydet
+      if (printBtn) {
+        printBtn.addEventListener('click', () => window.print());
+      }
+
+      // Türkçe karakter duyarlı normalleştirme
+      function normalizeTr(str) {
+        return String(str || '')
+          .replace(/İ/g, 'i')
+          .replace(/I/g, 'ı')
+          .toLowerCase()
+          .trim();
+      }
+
+      // Bölüm İçi Canlı Arama / Filtreleme
+      function applySearchFilter() {
+        const query = normalizeTr(searchInput.value);
+        searchClear.classList.toggle('hidden', !query);
+
+        if (!query) {
+          sections.forEach((sec) => sec.classList.remove('hidden'));
+          tocLinks.forEach((link) => link.classList.remove('hidden'));
+          searchStatus.classList.add('hidden');
+          noMatchBox.classList.add('hidden');
+          return;
+        }
+
+        let matchedCount = 0;
+        sections.forEach((sec) => {
+          const text = normalizeTr(sec.textContent);
+          const matched = text.includes(query);
+          sec.classList.toggle('hidden', !matched);
+
+          const link = tocLinks.find((l) => l.getAttribute('href') === `#${sec.id}`);
+          if (link) link.classList.toggle('hidden', !matched);
+          if (matched) matchedCount++;
+        });
+
+        searchStatus.textContent = `${matchedCount} bölüm eşleşti`;
+        searchStatus.classList.remove('hidden');
+        noMatchBox.classList.toggle('hidden', matchedCount > 0);
+      }
+
+      searchInput.addEventListener('input', applySearchFilter);
+      searchClear.addEventListener('click', () => {
+        searchInput.value = '';
+        applySearchFilter();
+        searchInput.focus();
+      });
+
+      // Kaydırdıkça Aktif Bölümü Vurgulama (Scroll-Spy)
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const id = entry.target.id;
+              tocLinks.forEach((link) => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+              });
+            });
+          },
+          { rootMargin: '-18% 0px -65% 0px', threshold: 0.01 }
+        );
+        sections.forEach((sec) => observer.observe(sec));
+      }
+    })();
+  </script>
+</body>
+</html>

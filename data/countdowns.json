@@ -1,0 +1,51 @@
+{
+  "updatedAt": "2027-01-01T18:00:00",
+  "academicYear": "2026 – 2027 Eğitim Yılı",
+  "items": [
+    {
+      "id": "cd-donem1-karne",
+      "active": true,
+      "pinned": false,
+      "title": "1. Dönem Sonu / Karne",
+      "targetDate": "2027-01-15",
+      "accent": "cyan",
+      "subtitle": "Yarıyıl Tatili Başlangıcı"
+    },
+    {
+      "id": "cd-donem2-baslangic",
+      "active": true,
+      "pinned": false,
+      "title": "2. Dönem Başlangıcı",
+      "targetDate": "2027-02-01",
+      "accent": "emerald",
+      "subtitle": "Yeni Dönem İlk Ders"
+    },
+    {
+      "id": "cd-ara-tatil",
+      "active": true,
+      "pinned": false,
+      "title": "2. Dönem Ara Tatil",
+      "targetDate": "2027-03-19",
+      "accent": "amber",
+      "subtitle": "İkinci Dönem Ara Tatili"
+    },
+    {
+      "id": "cd-yil-sonu-karne",
+      "active": true,
+      "pinned": false,
+      "title": "Eğitim Yılı Kapanış / Karne",
+      "targetDate": "2027-06-18",
+      "accent": "cyan",
+      "subtitle": "2026 – 2027 Eğitim Öğretim Yılı Kapanışı"
+    },
+    {
+      "id": "cd-yks-2027",
+      "active": true,
+      "pinned": true,
+      "title": "YKS 2027 (TYT - AYT)",
+      "targetDate": "2027-06-19",
+      "accent": "red",
+      "subtitle": "Yükseköğretim Kurumları Sınavı"
+    }
+  ]
+}

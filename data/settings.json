@@ -1,0 +1,22 @@
+{
+  "schoolName": "ATATÜRK ANADOLU LİSESİ",
+  "schoolSubtitle": "T.C. MİLLÎ EĞİTİM BAKANLIĞI • ANKARA",
+  "city": "Ankara",
+  "lat": 39.9334,
+  "lon": 32.8597,
+  "theme": "light",
+  "lessonPageDurationSec": 8,
+  "autoRefreshSec": 60,
+  "quoteDisplayMode": "alternate",
+  "quoteAlternateSec": 10,
+  "specialDaysDisplayMode": "alternate",
+  "specialDaysAlternateSec": 10,
+  "bookDisplayMode": "alternate",
+  "bookAlternateSec": 10,
+  "okulLogoPath": "assets/images/okul-logo.svg",
+  "mebLogoPath": "assets/images/meb-logo.png",
+  "logoUpdatedAt": 0,
+  "mebNewsUrl": "https://ornekokul.meb.k12.tr/icerikler/listele_230102_Haberler",
+  "mebAnnouncementsUrl": "https://ornekokul.meb.k12.tr/icerikler/listele_230103_Duyurular",
+  "updatedAt": "2027-01-01T18:37:44"
+}

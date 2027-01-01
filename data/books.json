@@ -1,0 +1,1791 @@
+{
+  "updatedAt": "2027-01-01T18:26:44",
+  "sourceFile": "Kitap_Okuma_Listesi.xlsx",
+  "totalBooks": 223,
+  "items": [
+    {
+      "id": "book-1",
+      "no": 1,
+      "title": "Simyacı",
+      "author": "Paulo Coelho",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-2",
+      "no": 2,
+      "title": "Bilgelik Hikayeleri",
+      "author": "Cevdet Kılıç",
+      "publisher": "İnsan Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-3",
+      "no": 3,
+      "title": "Küçük Şeyler",
+      "author": "Üstün Dökmen",
+      "publisher": "Remzi Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-4",
+      "no": 4,
+      "title": "Çanakkale Mahşeri",
+      "author": "Mehmet Niyazi",
+      "publisher": "Ötüken Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-5",
+      "no": 5,
+      "title": "Daha Dün Yaşadılar",
+      "author": "Mehmed Niyazi",
+      "publisher": "Ötüken Neşriyat",
+      "active": true
+    },
+    {
+      "id": "book-6",
+      "no": 6,
+      "title": "İki Dünya Arasında",
+      "author": "Mehmed Niyazi",
+      "publisher": "Ötüken Neşriyat",
+      "active": true
+    },
+    {
+      "id": "book-7",
+      "no": 7,
+      "title": "Satranç",
+      "author": "Stefan Zweig",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-8",
+      "no": 8,
+      "title": "Ay Işığı Sokağı",
+      "author": "Stefan Zweig",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-9",
+      "no": 9,
+      "title": "Olağanüstü Bir Gece",
+      "author": "Stefan Zweig",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-10",
+      "no": 10,
+      "title": "Bir Çöküşün Öyküsü",
+      "author": "Stefan Zweig",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-11",
+      "no": 11,
+      "title": "Amok Koşucusu",
+      "author": "Stefan Zweig",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-12",
+      "no": 12,
+      "title": "Ölü Filozoflar Kahvesi",
+      "author": "Vittorio Hösle-Nora K",
+      "publisher": "Koridor Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-13",
+      "no": 13,
+      "title": "Sol Ayağım",
+      "author": "Christy Brown",
+      "publisher": "Nora Kitap",
+      "active": true
+    },
+    {
+      "id": "book-14",
+      "no": 14,
+      "title": "Küçük Ağaç’ın Eğitimi",
+      "author": "Forrest Carter",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-15",
+      "no": 15,
+      "title": "En Kısa Dünya Tarihi",
+      "author": "Christopher Lascelles",
+      "publisher": "Tuti Kitap",
+      "active": true
+    },
+    {
+      "id": "book-16",
+      "no": 16,
+      "title": "Dünyanın En Büyük 100 Düşünürü",
+      "author": "Philip Stokes",
+      "publisher": "Yakamoz Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-17",
+      "no": 17,
+      "title": "İvan İlyiç’in Ölümü",
+      "author": "Lev N. Tolstoy",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-18",
+      "no": 18,
+      "title": "Dönüşüm",
+      "author": "Franz Kafka",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-19",
+      "no": 19,
+      "title": "Aforizmalar",
+      "author": "Franz Kafka",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-20",
+      "no": 20,
+      "title": "Babaya Mektup",
+      "author": "Franz Kafka",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-21",
+      "no": 21,
+      "title": "Öyküler",
+      "author": "F.M. Dostoyevski",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-22",
+      "no": 22,
+      "title": "Mutlu Prens Bütün Masallar Bütün Öyküler",
+      "author": "Oscar Wilde",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-23",
+      "no": 23,
+      "title": "Posta Kutusundaki Mızıka",
+      "author": "Ali Ural",
+      "publisher": "Şule Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-24",
+      "no": 24,
+      "title": "Güneşimin Önünden Çekil",
+      "author": "Ali Ural",
+      "publisher": "Şule Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-25",
+      "no": 25,
+      "title": "Peygamber’in Aynaları",
+      "author": "Ali Ural",
+      "publisher": "Şule Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-26",
+      "no": 26,
+      "title": "Satranç Oynayan Derviş",
+      "author": "Ali Ural",
+      "publisher": "Şule Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-27",
+      "no": 27,
+      "title": "Beyaz Zambaklar Ülkesinde",
+      "author": "Grigory Petrov",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-28",
+      "no": 28,
+      "title": "Bir Bilim Adamının Romanı",
+      "author": "Oğuz Atay",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-29",
+      "no": 29,
+      "title": "Gençler İçin En Güzel Bilim",
+      "author": "Jean-Marc Levy Leblond",
+      "publisher": "Türkiye İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-30",
+      "no": 30,
+      "title": "Kırdan Bayırdan Hikayeler",
+      "author": "Şevket Arı",
+      "publisher": "Hitabevi",
+      "active": true
+    },
+    {
+      "id": "book-31",
+      "no": 31,
+      "title": "Çağının Çocuğu",
+      "author": "Klaus Mann",
+      "publisher": "Saltokur",
+      "active": true
+    },
+    {
+      "id": "book-32",
+      "no": 32,
+      "title": "Açlık",
+      "author": "Knut Hamsun",
+      "publisher": "Varlık Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-33",
+      "no": 33,
+      "title": "Alçakgönüllü Bir Öneri",
+      "author": "Jonathan Swift",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-34",
+      "no": 34,
+      "title": "Atları da Vururlar",
+      "author": "Horace Mccoy",
+      "publisher": "Scala Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-35",
+      "no": 35,
+      "title": "Bozkırkurdu",
+      "author": "Hermann Hesse",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-36",
+      "no": 36,
+      "title": "Candide ya da İyimserlik",
+      "author": "Voltaire",
+      "publisher": "Sosyal Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-37",
+      "no": 37,
+      "title": "Çavdar Tarlasında Çocuklar",
+      "author": "J. D. Salinger",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-38",
+      "no": 38,
+      "title": "Dar Kapı",
+      "author": "Andre Gide",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-39",
+      "no": 39,
+      "title": "Sinan'ın Tekkesinde Ölüm",
+      "author": "İvo Andriç",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-40",
+      "no": 40,
+      "title": "Drina Köprüsü",
+      "author": "İvo Andriç",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-41",
+      "no": 41,
+      "title": "Fareler ve İnsanlar",
+      "author": "John Steinbeck",
+      "publisher": "Sel Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-42",
+      "no": 42,
+      "title": "Dr. Jekyll ile Bay Hyde",
+      "author": "Robert Louis Stevenson",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-43",
+      "no": 43,
+      "title": "Muhteşem Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-44",
+      "no": 44,
+      "title": "Kitaplarla Söyleşi",
+      "author": "Oğuzhan Saygılı",
+      "publisher": "İlgi Kültür Sanat Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-45",
+      "no": 45,
+      "title": "Martı Jonathan Livingston",
+      "author": "Richard Bach",
+      "publisher": "Epsilon Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-46",
+      "no": 46,
+      "title": "Hayvan Çiftliği",
+      "author": "George Orwell",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-47",
+      "no": 47,
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "publisher": "İthaki Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-48",
+      "no": 48,
+      "title": "Bülbülü Öldürmek",
+      "author": "Harper Lee",
+      "publisher": "Epsilon Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-49",
+      "no": 49,
+      "title": "Momo",
+      "author": "Michael Ende",
+      "publisher": "Pegasus Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-50",
+      "no": 50,
+      "title": "Beni Sessiz de Sevebilir misin?",
+      "author": "Kemal Sayar",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-51",
+      "no": 51,
+      "title": "Yavaşla! Bu Dünyadan Bir Defa Geçeceksin",
+      "author": "Kemal Sayar",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-52",
+      "no": 52,
+      "title": "Biraz Yağmur Kimseyi İncitmez",
+      "author": "Kemal Sayar",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-53",
+      "no": 53,
+      "title": "Her Şeyin Bir Anlamı var",
+      "author": "Kemal Sayar",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-54",
+      "no": 54,
+      "title": "Hayat Teselli Bulmaktır",
+      "author": "Kemal Sayar",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-55",
+      "no": 55,
+      "title": "Dünyanın Üç Yüzü",
+      "author": "Mustafa Ulusoy",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-56",
+      "no": 56,
+      "title": "Ay Terapisi",
+      "author": "Mustafa Ulusoy",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-57",
+      "no": 57,
+      "title": "Savaşçı",
+      "author": "Doğan Cüceloğlu",
+      "publisher": "Remzi Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-58",
+      "no": 58,
+      "title": "İletişim Donanımları",
+      "author": "Doğan Cüceloğlu",
+      "publisher": "Remzi Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-59",
+      "no": 59,
+      "title": "Diyojen’in Fıçısı ve Diğer Felsefe Öyküleri",
+      "author": "Oliver Dhilly",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-60",
+      "no": 60,
+      "title": "Filozoflar Ne Söyledi Biz Ne Anladık?",
+      "author": "Alain Stephen",
+      "publisher": "Maya Kitap",
+      "active": true
+    },
+    {
+      "id": "book-61",
+      "no": 61,
+      "title": "Filozof Çocuk",
+      "author": "Jana Mohr Lone",
+      "publisher": "Sola Unitas",
+      "active": true
+    },
+    {
+      "id": "book-62",
+      "no": 62,
+      "title": "1984",
+      "author": "George Orwell",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-63",
+      "no": 63,
+      "title": "Cesur Yeni Dünya",
+      "author": "Aldous Huxley",
+      "publisher": "İthaki Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-64",
+      "no": 64,
+      "title": "Büyük Filozoflardan 100 Önemli Aforizma",
+      "author": "Laurence Devillairs",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-65",
+      "no": 65,
+      "title": "Minerva ve Bilgelik",
+      "author": "Alain",
+      "publisher": "Doğu Batı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-66",
+      "no": 66,
+      "title": "Mutlu Olma Sanatı",
+      "author": "Alain",
+      "publisher": "Doğu Batı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-67",
+      "no": 67,
+      "title": "Özdeyişler",
+      "author": "François de La Rochefoucauld",
+      "publisher": "Doğu Batı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-68",
+      "no": 68,
+      "title": "Ermiş",
+      "author": "Halil Cibran",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-69",
+      "no": 69,
+      "title": "Meczup",
+      "author": "Halil Cibran",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-70",
+      "no": 70,
+      "title": "Ermişin Bahçesi",
+      "author": "Halil Cibran",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-71",
+      "no": 71,
+      "title": "Kum ve Köpük",
+      "author": "Halil Cibran",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-72",
+      "no": 72,
+      "title": "Gezgin",
+      "author": "Halil Cibran",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-73",
+      "no": 73,
+      "title": "Kadın Beyni Erkek Beyni",
+      "author": "Serkan Karaismailoğlu",
+      "publisher": "Elma Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-74",
+      "no": 74,
+      "title": "Beyinde Ararken Bağırsakta Buldum",
+      "author": "Serkan Karaismailoğlu",
+      "publisher": "Elma Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-75",
+      "no": 75,
+      "title": "Pia Mater",
+      "author": "Serkan Karaismailoğlu",
+      "publisher": "Elma Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-76",
+      "no": 76,
+      "title": "Filozoflar Nasıl Yürür?",
+      "author": "Roger Pol Droit",
+      "publisher": "Hep Kitap",
+      "active": true
+    },
+    {
+      "id": "book-77",
+      "no": 77,
+      "title": "Çocuklarla Felsefi Sohbetler",
+      "author": "Roger Pol Droit",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-78",
+      "no": 78,
+      "title": "Dostlar Arasında Küçük Felsefe Deneyimleri",
+      "author": "Roger Pol Droit",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-79",
+      "no": 79,
+      "title": "101 Gündelik Felsefe Deneyimi",
+      "author": "Roger Pol Droit",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-80",
+      "no": 80,
+      "title": "Deneme Yazmanın Kuralları",
+      "author": "Nigel Warburton",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-81",
+      "no": 81,
+      "title": "Sakıncalı Medrese Felsefe Tarihinden Seçmeler",
+      "author": "Müderris Sırrı",
+      "publisher": "Vadi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-82",
+      "no": 82,
+      "title": "Üstad Dedi ki",
+      "author": "Konfüçyüs",
+      "publisher": "Avangard Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-83",
+      "no": 83,
+      "title": "Yabancı",
+      "author": "Albert Camus",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-84",
+      "no": 84,
+      "title": "Düşüş",
+      "author": "Albert Camus",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-85",
+      "no": 85,
+      "title": "Kısa 20. Yüzyıl Tarihi",
+      "author": "Sina Akşin",
+      "publisher": "Türkiye İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-86",
+      "no": 86,
+      "title": "Kısa Türkiye Tarihi",
+      "author": "Sina Akşin",
+      "publisher": "Türkiye İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-87",
+      "no": 87,
+      "title": "Kızıma Felsefe Öğretiyorum",
+      "author": "Roger Pol Droit",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-88",
+      "no": 88,
+      "title": "Felsefe Okuma Rehberi",
+      "author": "Nigel Warburton",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-89",
+      "no": 89,
+      "title": "Felsefeye Giriş",
+      "author": "Nigel Warburton",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-90",
+      "no": 90,
+      "title": "Felsefenin Kısa Tarihi",
+      "author": "Nigel Warburton",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-91",
+      "no": 91,
+      "title": "Klasiklerle Felsefe",
+      "author": "Nigel Warburton",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-92",
+      "no": 92,
+      "title": "Güneş Ülkesi",
+      "author": "Tommasso Campanella",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-93",
+      "no": 93,
+      "title": "Yeni Atlantis",
+      "author": "Francis Bacon",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-94",
+      "no": 94,
+      "title": "Ütopya",
+      "author": "Thomas More",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-95",
+      "no": 95,
+      "title": "Deliliğe Övgü",
+      "author": "Erasmus",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-96",
+      "no": 96,
+      "title": "Bilim ve Yanılgı",
+      "author": "Taha Akyol",
+      "publisher": "Doğan Kitap",
+      "active": true
+    },
+    {
+      "id": "book-97",
+      "no": 97,
+      "title": "Onlar da Kahramandı Güce Boyun Eğmediler",
+      "author": "Taha Akyol",
+      "publisher": "Doğan Kitap",
+      "active": true
+    },
+    {
+      "id": "book-98",
+      "no": 98,
+      "title": "Hayat Yolunda Gençler İçin Anılar ve Öneriler",
+      "author": "Taha Akyol",
+      "publisher": "Doğan Kitap",
+      "active": true
+    },
+    {
+      "id": "book-99",
+      "no": 99,
+      "title": "Ama Hangi Atatürk?",
+      "author": "Taha Akyol",
+      "publisher": "Doğan Kitap",
+      "active": true
+    },
+    {
+      "id": "book-100",
+      "no": 100,
+      "title": "Mehmed Akif",
+      "author": "Sezai Karakoç",
+      "publisher": "Diriliş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-101",
+      "no": 101,
+      "title": "Ruhun Dirilişi",
+      "author": "Sezai Karakoç",
+      "publisher": "Diriliş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-102",
+      "no": 102,
+      "title": "Yunus Emre",
+      "author": "Sezai Karakoç",
+      "publisher": "Diriliş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-103",
+      "no": 103,
+      "title": "İnsanlığın Dirilişi",
+      "author": "Sezai Karakoç",
+      "publisher": "Diriliş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-104",
+      "no": 104,
+      "title": "Dualar ve Aminler Bir Dua Makamı",
+      "author": "Ümit Meriç",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-105",
+      "no": 105,
+      "title": "Babam Cemil Meriç",
+      "author": "Ümit Meriç",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-106",
+      "no": 106,
+      "title": "Yıldız Güncesi",
+      "author": "Stanislaw Lem",
+      "publisher": "Alfa Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-107",
+      "no": 107,
+      "title": "Siberya",
+      "author": "Stanislaw Lem",
+      "publisher": "Cem Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-108",
+      "no": 108,
+      "title": "Aden",
+      "author": "Stanislaw Lem",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-109",
+      "no": 109,
+      "title": "Yenilmez",
+      "author": "Stanislaw Lem",
+      "publisher": "İthaki Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-110",
+      "no": 110,
+      "title": "Görünmez Kentler",
+      "author": "Italo Calvino",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-111",
+      "no": 111,
+      "title": "Bir Geç Gecesi Eğer Bir Yolcu",
+      "author": "Italo Calvino",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-112",
+      "no": 112,
+      "title": "Klasikler Niçin Okunmalı",
+      "author": "Italo Calvino",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-113",
+      "no": 113,
+      "title": "Semerkant",
+      "author": "Amin Maalouf",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-114",
+      "no": 114,
+      "title": "Doğunun Limanları",
+      "author": "Amin Maalouf",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-115",
+      "no": 115,
+      "title": "Afrikalı Leo",
+      "author": "Amin Maalouf",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-116",
+      "no": 116,
+      "title": "Barbarları Beklerken",
+      "author": "J. M. Coetzee",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-117",
+      "no": 117,
+      "title": "Bilmemek",
+      "author": "Milan Kundera",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-118",
+      "no": 118,
+      "title": "Genç Werther'in Acıları",
+      "author": "Johann Wolfgang Goethe",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-119",
+      "no": 119,
+      "title": "Saatler, Ruhlar ve Kediler",
+      "author": "Beşir Ayvazoğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-120",
+      "no": 120,
+      "title": "Aşk Estetiği",
+      "author": "Beşir Ayvazoğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-121",
+      "no": 121,
+      "title": "İnsan Olmak",
+      "author": "Engin Geçtan",
+      "publisher": "Metis Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-122",
+      "no": 122,
+      "title": "Hayat",
+      "author": "Engin Geçtan",
+      "publisher": "Metis Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-123",
+      "no": 123,
+      "title": "Rastgele Ben",
+      "author": "Engin Geçtan",
+      "publisher": "Metis Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-124",
+      "no": 124,
+      "title": "İnsanın Anlam Arayışı",
+      "author": "Viktor Emil Frankl",
+      "publisher": "Okuyan Us Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-125",
+      "no": 125,
+      "title": "Sokrates’in Savunması",
+      "author": "Platon",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-126",
+      "no": 126,
+      "title": "İnsan Tabiatını Tanıma",
+      "author": "Alfred Adler",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-127",
+      "no": 127,
+      "title": "Aforizmalar",
+      "author": "Soren Kierkegaard",
+      "publisher": "Pinhan Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-128",
+      "no": 128,
+      "title": "Meseller",
+      "author": "Soren Kierkegaard",
+      "publisher": "Pinhan Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-129",
+      "no": 129,
+      "title": "Korku ve Titreme",
+      "author": "Soren Kierkegaard",
+      "publisher": "Say Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-130",
+      "no": 130,
+      "title": "Kendimi Keşfediyorum",
+      "author": "Sinan Canan-Azize Şahin",
+      "publisher": "Tuti Kitap",
+      "active": true
+    },
+    {
+      "id": "book-131",
+      "no": 131,
+      "title": "Gelecekten Beyin Öyküleri",
+      "author": "Sinan Canan",
+      "publisher": "Tuti Kitap",
+      "active": true
+    },
+    {
+      "id": "book-132",
+      "no": 132,
+      "title": "Dijital Gelecekte İnsan Kalmak",
+      "author": "Sinan Canan",
+      "publisher": "Tuti Kitap",
+      "active": true
+    },
+    {
+      "id": "book-133",
+      "no": 133,
+      "title": "Unutulacak Şeyler",
+      "author": "Sinan Canan",
+      "publisher": "Tuti Kitap",
+      "active": true
+    },
+    {
+      "id": "book-134",
+      "no": 134,
+      "title": "Değişen Beynim",
+      "author": "Sinan Canan",
+      "publisher": "Tuti Kitap",
+      "active": true
+    },
+    {
+      "id": "book-135",
+      "no": 135,
+      "title": "Kimsenin Bilemeyeceği Şeyler",
+      "author": "Sinan Canan",
+      "publisher": "Tuti Kitap",
+      "active": true
+    },
+    {
+      "id": "book-136",
+      "no": 136,
+      "title": "Beynin Sırları",
+      "author": "Pelin Çift-Sinan Canan",
+      "publisher": "Destek Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-137",
+      "no": 137,
+      "title": "İncognito Beynin Gizli Hayatı",
+      "author": "David Eagleman",
+      "publisher": "Domingo Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-138",
+      "no": 138,
+      "title": "Hayatın Anlamı Var mı?",
+      "author": "Erol Göka",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-139",
+      "no": 139,
+      "title": "30 Saniyede Felsefe",
+      "author": "Barry Loewer",
+      "publisher": "Caretta Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-140",
+      "no": 140,
+      "title": "Bana Felsefe Yapma",
+      "author": "Baldan Partaner Dolun",
+      "publisher": "Kaldırım Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-141",
+      "no": 141,
+      "title": "Nasıl Filozof Olunur?",
+      "author": "Gary Cox",
+      "publisher": "Aylak Kitap",
+      "active": true
+    },
+    {
+      "id": "book-142",
+      "no": 142,
+      "title": "Deneyen Felsefe",
+      "author": "Ahmet İnam",
+      "publisher": "Yeni İnsan Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-143",
+      "no": 143,
+      "title": "Genç Okurlar İçin Kısa Bir Dünya Tarihi",
+      "author": "E. H. Gombrich",
+      "publisher": "İnkılap Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-144",
+      "no": 144,
+      "title": "Kırk Hadis",
+      "author": "İsmet Özel",
+      "publisher": "Tiyo Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-145",
+      "no": 145,
+      "title": "Taşları Yemek Yasak",
+      "author": "İsmet Özel",
+      "publisher": "Tiyo Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-146",
+      "no": 146,
+      "title": "Sorulunca Söylenen",
+      "author": "İsmet Özel",
+      "publisher": "Tiyo Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-147",
+      "no": 147,
+      "title": "Faydasız Randevu",
+      "author": "İsmet Özel",
+      "publisher": "Tiyo Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-148",
+      "no": 148,
+      "title": "Filozof Ahmed",
+      "author": "Alain Badiou",
+      "publisher": "Pharmakon Kitap",
+      "active": true
+    },
+    {
+      "id": "book-149",
+      "no": 149,
+      "title": "Gençler İçin Felsefe",
+      "author": "Nuran Direk",
+      "publisher": "Pan Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-150",
+      "no": 150,
+      "title": "Felsefe Makinesi",
+      "author": "Peter Worley",
+      "publisher": "Paraşüt Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-151",
+      "no": 151,
+      "title": "Gog",
+      "author": "Giovanni Papini",
+      "publisher": "Türkiye İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-152",
+      "no": 152,
+      "title": "Felsefi Öyküler",
+      "author": "Halil Cibran",
+      "publisher": "Kafekültür Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-153",
+      "no": 153,
+      "title": "Bir Mabed Savaşçısı",
+      "author": "Dücane Cündioğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-154",
+      "no": 154,
+      "title": "Bir Mabed İşçisi",
+      "author": "Dücane Cündioğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-155",
+      "no": 155,
+      "title": "Bir Mabed Bekçisi",
+      "author": "Dücane Cündioğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-156",
+      "no": 156,
+      "title": "Ölümün Dört Rengi",
+      "author": "Dücane Cündioğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-157",
+      "no": 157,
+      "title": "Göz İzi",
+      "author": "Dücane Cündioğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-158",
+      "no": 158,
+      "title": "Düşünce Düşlenir",
+      "author": "Dücane Cündioğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-159",
+      "no": 159,
+      "title": "Akif’e Dair",
+      "author": "Dücane Cündioğlu",
+      "publisher": "Kapı Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-160",
+      "no": 160,
+      "title": "İklimler",
+      "author": "Andre Maurois",
+      "publisher": "Helikopter Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-161",
+      "no": 161,
+      "title": "Körlük",
+      "author": "Jose Saramago",
+      "publisher": "Kırmızı Kedi Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-162",
+      "no": 162,
+      "title": "Görmek",
+      "author": "Jose Saramago",
+      "publisher": "Kırmızı Kedi Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-163",
+      "no": 163,
+      "title": "Ölüm Bir Varmış Bir Yokmuş",
+      "author": "Jose Saramago",
+      "publisher": "Kırmızı Kedi Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-164",
+      "no": 164,
+      "title": "Kabil",
+      "author": "Jose Saramago",
+      "publisher": "Kırmızı Kedi Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-165",
+      "no": 165,
+      "title": "Kesin İnançlılar",
+      "author": "Eric Hoffer",
+      "publisher": "Olvido Kitap",
+      "active": true
+    },
+    {
+      "id": "book-166",
+      "no": 166,
+      "title": "Değişim Sancısı",
+      "author": "Eric Hoffer",
+      "publisher": "Dergah Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-167",
+      "no": 167,
+      "title": "Adil Hafızanın Işığında Osmanlı'nın Son Savaşı",
+      "author": "Altay Cengizer",
+      "publisher": "Ötüken Neşriyat",
+      "active": true
+    },
+    {
+      "id": "book-168",
+      "no": 168,
+      "title": "Cemil Meriç Konuşuyor",
+      "author": "Mustafa Armağan",
+      "publisher": "Ketebe Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-169",
+      "no": 169,
+      "title": "Hangi Atatürk",
+      "author": "Attila İlhan",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-170",
+      "no": 170,
+      "title": "Hangi Batı",
+      "author": "Attila İlhan",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-171",
+      "no": 171,
+      "title": "Gurbet Hikâyeleri",
+      "author": "Refik Halit Karay",
+      "publisher": "İnkılap Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-172",
+      "no": 172,
+      "title": "Semaver",
+      "author": "Sait Faik Abasıyanık",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-173",
+      "no": 173,
+      "title": "İntibah",
+      "author": "Namık Kemal",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-174",
+      "no": 174,
+      "title": "Sergüzeşt",
+      "author": "Samipaşazade Sezai",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-175",
+      "no": 175,
+      "title": "Karabibik",
+      "author": "Nabizade Nazım",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-176",
+      "no": 176,
+      "title": "Karabibik - Zehra",
+      "author": "Nabizade Nazım",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-177",
+      "no": 177,
+      "title": "Suç ve Ceza",
+      "author": "Dostoyevski",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-178",
+      "no": 178,
+      "title": "Satranç",
+      "author": "Stefan Zweig",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-179",
+      "no": 179,
+      "title": "Dönüşüm",
+      "author": "Kafka",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-180",
+      "no": 180,
+      "title": "Bülbülü Öldürmek",
+      "author": "Harper Lee",
+      "publisher": "Epsilon Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-181",
+      "no": 181,
+      "title": "Şair Evlenmesi",
+      "author": "Şinasi",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-182",
+      "no": 182,
+      "title": "Vatan Yahut Silistre",
+      "author": "Namık Kemal",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-183",
+      "no": 183,
+      "title": "Fatma Aliye: Uzak Ülke",
+      "author": "Fatma Karabıyık Barbarosoğlu",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-184",
+      "no": 184,
+      "title": "9. Hariciye Koğuşu",
+      "author": "Peyami Safa",
+      "publisher": "Ötüken Neşriyat",
+      "active": true
+    },
+    {
+      "id": "book-185",
+      "no": 185,
+      "title": "Handan",
+      "author": "Halide Edip Adıvar",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-186",
+      "no": 186,
+      "title": "Seyahat Jurnali",
+      "author": "Direktör Ali Bey",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-187",
+      "no": 187,
+      "title": "Dede Korkut Hikâyeleri",
+      "author": "Muharrem Ergin",
+      "publisher": "Boğaziçi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-188",
+      "no": 188,
+      "title": "Yusuf ile Züleyha",
+      "author": "Nazan Bekiroğlu",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-189",
+      "no": 189,
+      "title": "Aşk Kapını Ben Geldim",
+      "author": "Aydın Hız",
+      "publisher": "Timaş Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-190",
+      "no": 190,
+      "title": "Küçük Şeyler",
+      "author": "Samipaşazade Sezai",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-191",
+      "no": 191,
+      "title": "Memleket Hikâyeleri",
+      "author": "Refik Halit Karay",
+      "publisher": "İnkılap Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-192",
+      "no": 192,
+      "title": "Üç Anadolu Efsanesi",
+      "author": "Yaşar Kemal",
+      "publisher": "Üç Anadolu Efsanesi",
+      "active": true
+    },
+    {
+      "id": "book-193",
+      "no": 193,
+      "title": "Gazap Üzümleri",
+      "author": "John Steinbeck",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-194",
+      "no": 194,
+      "title": "Sineklerin Tanrısı",
+      "author": "William Golding",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-195",
+      "no": 195,
+      "title": "Cezmi",
+      "author": "Namık Kemal",
+      "publisher": "İskele Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-196",
+      "no": 196,
+      "title": "Turfanda mı Turfa mı?",
+      "author": "Mizancı Murat",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-197",
+      "no": 197,
+      "title": "Mai ve Siyah",
+      "author": "Halit Ziya Uşaklıgil",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-198",
+      "no": 198,
+      "title": "Kiralık Konak",
+      "author": "Yakup Kadri Karaosmanoğlu",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-199",
+      "no": 199,
+      "title": "Acımak",
+      "author": "Reşat Nuri Güntekin",
+      "publisher": "İnkılap Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-200",
+      "no": 200,
+      "title": "Ateşten Gömlek",
+      "author": "Halide Edip Adıvar",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-201",
+      "no": 201,
+      "title": "Genç Kız Kalbi",
+      "author": "Mehmet Rauf",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-202",
+      "no": 202,
+      "title": "Mor Salkımlı Ev",
+      "author": "Halide Edip Adıvar",
+      "publisher": "Can Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-203",
+      "no": 203,
+      "title": "Zoraki Diplomat",
+      "author": "Yakup Kadri Karaosmanoğlu",
+      "publisher": "Zoraki Diplomat",
+      "active": true
+    },
+    {
+      "id": "book-204",
+      "no": 204,
+      "title": "Refet",
+      "author": "Fatma Aliye",
+      "publisher": "Türkiye İş Bankası Kültür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-205",
+      "no": 205,
+      "title": "Küçük Paşa",
+      "author": "Ebubekir Hâzım Tepeyran",
+      "publisher": "İnkılap Kitabevi",
+      "active": true
+    },
+    {
+      "id": "book-206",
+      "no": 206,
+      "title": "Aganta Burina Burinata",
+      "author": "Halikarnas Balıkçısı",
+      "publisher": "Bilgi Yayınevi",
+      "active": true
+    },
+    {
+      "id": "book-207",
+      "no": 207,
+      "title": "Üç İstanbul",
+      "author": "Mithat Cemal Kuntay",
+      "publisher": "Oğlak Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-208",
+      "no": 208,
+      "title": "Değirmen",
+      "author": "Sabahattin Ali",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-209",
+      "no": 209,
+      "title": "Denize Açılan Kapı",
+      "author": "Rasim Özdenören",
+      "publisher": "İz Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-210",
+      "no": 210,
+      "title": "Beyhude Ömrüm",
+      "author": "Mustafa Kutlu",
+      "publisher": "Dergah Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-211",
+      "no": 211,
+      "title": "Bize Göre",
+      "author": "Ahmet Haşim",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-212",
+      "no": 212,
+      "title": "Şehir Mektupları",
+      "author": "Ahmet Rasim",
+      "publisher": "Metropol Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-213",
+      "no": 213,
+      "title": "Kalpaklılar",
+      "author": "Samim Kocagöz",
+      "publisher": "Literatür Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-214",
+      "no": 214,
+      "title": "Gül Yetiştiren Adam",
+      "author": "Rasim Özdenören",
+      "publisher": "İz Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-215",
+      "no": 215,
+      "title": "Kuyucaklı Yusuf",
+      "author": "Sabahattin Ali",
+      "publisher": "İş Bankası Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-216",
+      "no": 216,
+      "title": "Saatleri Ayarlama Enstitüsü",
+      "author": "Ahmet Hamdi Tanpınar",
+      "publisher": "Dergah Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-217",
+      "no": 217,
+      "title": "Fatih Harbiye",
+      "author": "Peyami Safa",
+      "publisher": "Ötüken Neşriyat",
+      "active": true
+    },
+    {
+      "id": "book-218",
+      "no": 218,
+      "title": "Yılkı Atı",
+      "author": "Abbas Sayar",
+      "publisher": "Ötüken Neşriyat",
+      "active": true
+    },
+    {
+      "id": "book-219",
+      "no": 219,
+      "title": "Puslu Kıtalar Atlası",
+      "author": "İhsan Oktay Anar",
+      "publisher": "İletişim Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-220",
+      "no": 220,
+      "title": "Ağrı Dağı Efsanesi",
+      "author": "Yaşar Kemal",
+      "publisher": "Yapı Kredi Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-221",
+      "no": 221,
+      "title": "Falaka",
+      "author": "Ahmet Rasim",
+      "publisher": "Can Çocuk Yayınları",
+      "active": true
+    },
+    {
+      "id": "book-222",
+      "no": 222,
+      "title": "Zehra",
+      "author": "Nabizade Nâzım",
+      "publisher": "İskele Yayıncılık",
+      "active": true
+    },
+    {
+      "id": "book-223",
+      "no": 223,
+      "title": "Uzun Hikâye",
+      "author": "Mustafa Kutlu",
+      "publisher": "Dergah Yayınları",
+      "active": true
+    }
+  ]
+}

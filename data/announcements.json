@@ -1,0 +1,88 @@
+{
+  "updatedAt": "2027-01-01T18:00:00",
+  "defaultDurationSec": 9,
+  "items": [
+    {
+      "id": "demo-haber-bilim",
+      "active": true,
+      "layout": "stacked",
+      "category": "HABER",
+      "categoryLabel": "HABER",
+      "title": "Bilim ve Robotik Şenliği Büyük İlgi Gördü",
+      "body": "Okulumuz STEM ve tasarım atölyesinde öğrencilerimizin hazırladığı yapay zekâ, yenilenebilir enerji ve yazılım temalı 24 özgün proje ziyaretçilerle buluştu.",
+      "image": "assets/images/posters/demo-haber-bilim-senligi.svg",
+      "dateLabel": "1 Ocak 2027",
+      "metaTags": [
+        "24 Öğrenci Projesi",
+        "STEM Atölyesi"
+      ],
+      "footerLeft": "Okul Web Sitesi",
+      "footerRight": "ornekokul.meb.k12.tr",
+      "sourceUrl": "",
+      "startDate": "",
+      "endDate": "",
+      "durationSec": 10
+    },
+    {
+      "id": "demo-ann-sinav",
+      "active": true,
+      "layout": "text",
+      "category": "ONEMLI",
+      "categoryLabel": "ÖNEMLİ",
+      "title": "1. Dönem 2. Ortak Yazılı Sınav Takvimi ve Çalışma Düzeni",
+      "body": "Tüm sınıf düzeylerinde 2. yazılı sınavlar 4 Ocak Pazartesi günü başlayacaktır. Öğrencilerimizin sınav salon listelerini kat panolarından kontrol etmeleri ve sınav saatinden 10 dakika önce sınıflarında hazır bulunmaları gerekmektedir.",
+      "image": "",
+      "dateLabel": "30 Aralık 2026",
+      "metaTags": [
+        "Başlangıç: 4 Ocak Pazartesi",
+        "Salon Listeleri Katlarda",
+        "Z-Kütüphane Etüt: 16:00 – 17:30"
+      ],
+      "footerLeft": "Okul İdaresi",
+      "footerRight": "Ankara",
+      "sourceUrl": "",
+      "startDate": "",
+      "endDate": "",
+      "durationSec": 9
+    },
+    {
+      "id": "demo-ann-tubitak",
+      "active": true,
+      "layout": "split",
+      "category": "ETKINLIK",
+      "categoryLabel": "ETKİNLİK",
+      "title": "TÜBİTAK 4006 Bilim Fuarı Proje Başvuruları Başladı",
+      "body": "Fen bilimleri, yazılım, robotik, tarih ve edebiyat alanlarında özgün projelerini sergilemek isteyen öğrencilerimiz danışman öğretmenleriyle birlikte proje özet formlarını teslim edebilirler.",
+      "image": "assets/images/posters/tubitak-bilim-fuari.svg",
+      "dateLabel": "12 Ocak 2027",
+      "metaTags": [
+        "Son Başvuru: 12 Ocak Salı",
+        "Danışman Onayı Gerekli"
+      ],
+      "footerLeft": "Proje Koordinasyon Kurulu",
+      "footerRight": "Konferans Salonu",
+      "sourceUrl": "",
+      "startDate": "",
+      "endDate": "",
+      "durationSec": 10
+    },
+    {
+      "id": "demo-ann-kariyer",
+      "active": true,
+      "layout": "poster",
+      "category": "DUYURU",
+      "categoryLabel": "DUYURU",
+      "title": "Kariyer ve Meslek Tanıtım Günleri",
+      "body": "Üniversite akademisyenleri, mezunlarımız ve meslek temsilcileri 18–22 Ocak tarihlerinde öğrencilerimizle buluşuyor.",
+      "image": "assets/images/posters/kariyer-gunleri-afis.svg",
+      "dateLabel": "18 – 22 Ocak 2027",
+      "metaTags": [],
+      "footerLeft": "Rehberlik Servisi",
+      "footerRight": "Atatürk Anadolu Lisesi",
+      "sourceUrl": "",
+      "startDate": "",
+      "endDate": "",
+      "durationSec": 10
+    }
+  ]
+}

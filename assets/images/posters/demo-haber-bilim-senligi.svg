@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="newsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091124" />
+      <stop offset="48%" stop-color="#172554" />
+      <stop offset="100%" stop-color="#0C3559" />
+    </linearGradient>
+    <radialGradient id="newsCyanGlow" cx="74%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="newsEmeraldGlow" cx="22%" cy="76%" r="38%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="newsAccentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#newsBg)" />
+  <rect width="1280" height="720" fill="url(#newsCyanGlow)" />
+  <rect width="1280" height="720" fill="url(#newsEmeraldGlow)" />
+
+  <!-- Modern arka plan geometrik ızgara -->
+  <g stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1">
+    <line x1="160" y1="0" x2="160" y2="720" />
+    <line x1="320" y1="0" x2="320" y2="720" />
+    <line x1="480" y1="0" x2="480" y2="720" />
+    <line x1="640" y1="0" x2="640" y2="720" />
+    <line x1="800" y1="0" x2="800" y2="720" />
+    <line x1="960" y1="0" x2="960" y2="720" />
+    <line x1="1120" y1="0" x2="1120" y2="720" />
+    <line x1="0" y1="144" x2="1280" y2="144" />
+    <line x1="0" y1="288" x2="1280" y2="288" />
+    <line x1="0" y1="432" x2="1280" y2="432" />
+    <line x1="0" y1="576" x2="1280" y2="576" />
+  </g>
+
+  <!-- Sağ: Modern Bilim & Robotik İllüstrasyonu -->
+  <g transform="translate(955, 360)">
+    <circle r="245" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="2" />
+    <circle r="190" fill="#0F172A" fill-opacity="0.52" stroke="#818CF8" stroke-opacity="0.34" stroke-width="2" stroke-dasharray="10 8" />
+    <circle r="132" fill="#1E293B" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="2" />
+
+    <!-- Atom / Yörünge halkaları -->
+    <ellipse rx="165" ry="56" fill="none" stroke="#38BDF8" stroke-width="3.5" transform="rotate(-24)" />
+    <ellipse rx="165" ry="56" fill="none" stroke="#10B981" stroke-width="3.5" transform="rotate(36)" />
+    <ellipse rx="165" ry="56" fill="none" stroke="#818CF8" stroke-width="3" transform="rotate(90)" />
+
+    <!-- Merkez ampul / fikir çekirdeği -->
+    <circle r="44" fill="#1E3A8A" stroke="#7DD3FC" stroke-width="3" />
+    <path d="M-16,-6 C-16,-19 16,-19 16,-6 C16,3 9,8 9,15 L-9,15 C-9,8 -16,3 -16,-6 Z" fill="#FDE68A" />
+    <rect x="-8" y="18" width="16" height="5" rx="2.5" fill="#7DD3FC" />
+    <rect x="-6" y="25" width="12" height="4" rx="2" fill="#38BDF8" />
+
+    <!-- Yörünge düğümleri -->
+    <circle cx="-150" cy="-66" r="10" fill="#F59E0B" />
+    <circle cx="136" cy="94" r="10" fill="#10B981" />
+    <circle cx="0" cy="-165" r="9" fill="#38BDF8" />
+    <circle cx="144" cy="-78" r="7" fill="#A5B4FC" />
+  </g>
+
+  <!-- Sol: Kurumsal Haber Başlık Alanı -->
+  <g transform="translate(86, 152)">
+    <rect x="0" y="0" width="380" height="42" rx="21" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <text x="190" y="27" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.8">ATATÜRK ANADOLU LİSESİ • ANKARA</text>
+
+    <text x="0" y="128" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1">BİLİM VE ROBOTİK</text>
+    <text x="0" y="198" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.5">ŞENLİĞİ 2027</text>
+
+    <rect x="0" y="226" width="540" height="5" rx="2.5" fill="url(#newsAccentBar)" />
+
+    <text x="0" y="278" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="500">Yapay zekâ, yenilenebilir enerji ve yazılım alanında</text>
+    <text x="0" y="314" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="500">24 özgün öğrenci projesi okul fuayesinde sergilendi.</text>
+
+    <g transform="translate(0, 362)">
+      <rect x="0" y="0" width="210" height="54" rx="12" fill="#0F172A" fill-opacity="0.76" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.5" />
+      <text x="105" y="34" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">24 Öğrenci Projesi</text>
+
+      <rect x="228" y="0" width="248" height="54" rx="12" fill="#0F172A" fill-opacity="0.76" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5" />
+      <text x="352" y="34" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">STEM &amp; Tasarım Atölyesi</text>
+    </g>
+  </g>
+</svg>

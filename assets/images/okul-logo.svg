@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" width="240" height="300">
+  <defs>
+    <linearGradient id="aalOuterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="55%" stop-color="#172554" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="aalSkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <radialGradient id="aalInnerBg" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="72%" stop-color="#F0F7FF" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </radialGradient>
+    <linearGradient id="aalFlameGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <!-- Üst ve alt oval metin yayları -->
+    <path id="topArc" d="M 28,150 A 92,122 0 1,1 212,150" />
+    <path id="bottomArc" d="M 32,162 A 88,116 0 0,0 208,162" />
+  </defs>
+
+  <!-- Dış Kurumsal Oval Çerçeve -->
+  <ellipse cx="120" cy="150" rx="114" ry="144" fill="url(#aalOuterGrad)" stroke="#38BDF8" stroke-width="4" />
+  <ellipse cx="120" cy="150" rx="108" ry="138" fill="none" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2" />
+
+  <!-- İç Oval Kalkan -->
+  <ellipse cx="120" cy="150" rx="76" ry="104" fill="url(#aalInnerBg)" stroke="#38BDF8" stroke-width="3" />
+  <ellipse cx="120" cy="150" rx="70" ry="98" fill="none" stroke="#1E3A8A" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="4 3" />
+
+  <!-- Üst Yay Yazısı: ATATÜRK ANADOLU LİSESİ -->
+  <text fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="1.45">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">ATATÜRK ANADOLU LİSESİ</textPath>
+  </text>
+
+  <!-- Alt Yay Yazısı: 1995 • ANKARA -->
+  <text fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">• 1995 • ANKARA •</textPath>
+  </text>
+
+  <!-- Yan Dekoratif Yıldızlar -->
+  <circle cx="24" cy="150" r="3.2" fill="#38BDF8" />
+  <circle cx="216" cy="150" r="3.2" fill="#38BDF8" />
+
+  <!-- Merkez Motif: Yıldız + Meşale + Açık Kitap + Defne Yaprakları -->
+  <g transform="translate(120, 150)">
+    <!-- Üst Kurumsal Yıldız -->
+    <polygon
+      points="0,-82 4.5,-69 18,-69 7,-61 11,-48 0,-56 -11,-48 -7,-61 -18,-69 -4.5,-69"
+      fill="#1E3A8A"
+      stroke="#38BDF8"
+      stroke-width="1.4"
+    />
+
+    <!-- Meşale Alevi -->
+    <path
+      d="M 0,-44 C 13,-31 15,-14 6,-2 C 3,2 2,5 0,6 C -2,5 -3,2 -6,-2 C -15,-14 -13,-31 0,-44 Z"
+      fill="url(#aalFlameGrad)"
+    />
+    <path
+      d="M 0,-29 C 6,-21 7,-11 2,-4 C 1,-2 0,-1 0,0 C 0,-1 -1,-2 -2,-4 C -7,-11 -6,-21 0,-29 Z"
+      fill="#FEF3C7"
+    />
+
+    <!-- Meşale Gövdesi -->
+    <path
+      d="M -11,4 L 11,4 L 7,14 L -7,14 Z"
+      fill="#1E3A8A"
+    />
+    <path
+      d="M -5,14 L 5,14 L 3.5,48 L -3.5,48 Z"
+      fill="#172554"
+    />
+    <rect x="-8" y="45" width="16" height="4.5" rx="2" fill="#0284C7" />
+
+    <!-- Açık Kitap -->
+    <path
+      d="M -48,18 C -30,8 -10,10 0,20 C 10,10 30,8 48,18 L 48,54 C 30,44 10,46 0,56 C -10,46 -30,44 -48,54 Z"
+      fill="#FFFFFF"
+      stroke="#1E3A8A"
+      stroke-width="3.2"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M -42,24 C -27,17 -11,18 0,26 C 11,18 27,17 42,24"
+      fill="none"
+      stroke="#38BDF8"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M -42,34 C -27,27 -11,28 0,36 C 11,28 27,27 42,34"
+      fill="none"
+      stroke="#93C5FD"
+      stroke-width="1.8"
+      stroke-linecap="round"
+    />
+    <path
+      d="M -42,44 C -27,37 -11,38 0,46 C 11,38 27,37 42,44"
+      fill="none"
+      stroke="#93C5FD"
+      stroke-width="1.8"
+      stroke-linecap="round"
+    />
+    <line x1="0" y1="20" x2="0" y2="56" stroke="#1E3A8A" stroke-width="2.6" />
+
+    <!-- Alt Kurumsal Şerit: AAL -->
+    <rect x="-32" y="64" width="64" height="20" rx="10" fill="url(#aalSkyGrad)" />
+    <text x="0" y="78.5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2.5">AAL</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Yerel çalışma ve güvenlik dosyaları
+data/auth.json
+data/server.pid
+
+# Yedekleme ve offline kurulum paketleri
+**/backups/
+Kur/
+
+# İşletim sistemi ve günlük dosyaları
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,3962 @@
+{
+  "updatedAt": "2027-01-01T18:26:43",
+  "sourceFile": "ornek_ders_programi.xlsx",
+  "totalClasses": 12,
+  "bellSchedule": {
+    "lunchThresholdMin": 25,
+    "days": {
+      "1": [
+        {
+          "period": 1,
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "period": 2,
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "period": 3,
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "period": 4,
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "period": 5,
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "period": 6,
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "period": 7,
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "period": 8,
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "2": [
+        {
+          "period": 1,
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "period": 2,
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "period": 3,
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "period": 4,
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "period": 5,
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "period": 6,
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "period": 7,
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "period": 8,
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "3": [
+        {
+          "period": 1,
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "period": 2,
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "period": 3,
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "period": 4,
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "period": 5,
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "period": 6,
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "period": 7,
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "period": 8,
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "4": [
+        {
+          "period": 1,
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "period": 2,
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "period": 3,
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "period": 4,
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "period": 5,
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "period": 6,
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "period": 7,
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "period": 8,
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "5": [
+        {
+          "period": 1,
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "period": 2,
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "period": 3,
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "period": 4,
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "period": 5,
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "period": 6,
+          "start": "13:40",
+          "end": "14:20"
+        },
+        {
+          "period": 7,
+          "start": "14:30",
+          "end": "15:10"
+        },
+        {
+          "period": 8,
+          "start": "15:20",
+          "end": "16:00"
+        }
+      ]
+    },
+    "weekday": [
+      {
+        "period": 1,
+        "start": "08:30",
+        "end": "09:10"
+      },
+      {
+        "period": 2,
+        "start": "09:25",
+        "end": "10:05"
+      },
+      {
+        "period": 3,
+        "start": "10:15",
+        "end": "10:55"
+      },
+      {
+        "period": 4,
+        "start": "11:05",
+        "end": "11:45"
+      },
+      {
+        "period": 5,
+        "start": "11:50",
+        "end": "12:30"
+      },
+      {
+        "period": 6,
+        "start": "13:30",
+        "end": "14:10"
+      },
+      {
+        "period": 7,
+        "start": "14:20",
+        "end": "15:00"
+      },
+      {
+        "period": 8,
+        "start": "15:10",
+        "end": "15:50"
+      }
+    ],
+    "friday": [
+      {
+        "period": 1,
+        "start": "08:30",
+        "end": "09:10"
+      },
+      {
+        "period": 2,
+        "start": "09:25",
+        "end": "10:05"
+      },
+      {
+        "period": 3,
+        "start": "10:15",
+        "end": "10:55"
+      },
+      {
+        "period": 4,
+        "start": "11:05",
+        "end": "11:45"
+      },
+      {
+        "period": 5,
+        "start": "11:50",
+        "end": "12:30"
+      },
+      {
+        "period": 6,
+        "start": "13:40",
+        "end": "14:20"
+      },
+      {
+        "period": 7,
+        "start": "14:30",
+        "end": "15:10"
+      },
+      {
+        "period": 8,
+        "start": "15:20",
+        "end": "16:00"
+      }
+    ],
+    "slots": {
+      "1": [
+        {
+          "type": "lesson",
+          "period": 1,
+          "label": "1. DERS",
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 2,
+          "label": "Teneffüs",
+          "start": "09:10",
+          "end": "09:25",
+          "durationMin": 15
+        },
+        {
+          "type": "lesson",
+          "period": 2,
+          "label": "2. DERS",
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 3,
+          "label": "Teneffüs",
+          "start": "10:05",
+          "end": "10:15",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 3,
+          "label": "3. DERS",
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 4,
+          "label": "Teneffüs",
+          "start": "10:55",
+          "end": "11:05",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 4,
+          "label": "4. DERS",
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 5,
+          "label": "Teneffüs",
+          "start": "11:45",
+          "end": "11:50",
+          "durationMin": 5
+        },
+        {
+          "type": "lesson",
+          "period": 5,
+          "label": "5. DERS",
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "type": "lunch",
+          "nextPeriod": 6,
+          "label": "Öğle Arası",
+          "start": "12:30",
+          "end": "13:30",
+          "durationMin": 60
+        },
+        {
+          "type": "lesson",
+          "period": 6,
+          "label": "6. DERS",
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 7,
+          "label": "Teneffüs",
+          "start": "14:10",
+          "end": "14:20",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 7,
+          "label": "7. DERS",
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 8,
+          "label": "Teneffüs",
+          "start": "15:00",
+          "end": "15:10",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 8,
+          "label": "8. DERS",
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "2": [
+        {
+          "type": "lesson",
+          "period": 1,
+          "label": "1. DERS",
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 2,
+          "label": "Teneffüs",
+          "start": "09:10",
+          "end": "09:25",
+          "durationMin": 15
+        },
+        {
+          "type": "lesson",
+          "period": 2,
+          "label": "2. DERS",
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 3,
+          "label": "Teneffüs",
+          "start": "10:05",
+          "end": "10:15",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 3,
+          "label": "3. DERS",
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 4,
+          "label": "Teneffüs",
+          "start": "10:55",
+          "end": "11:05",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 4,
+          "label": "4. DERS",
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 5,
+          "label": "Teneffüs",
+          "start": "11:45",
+          "end": "11:50",
+          "durationMin": 5
+        },
+        {
+          "type": "lesson",
+          "period": 5,
+          "label": "5. DERS",
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "type": "lunch",
+          "nextPeriod": 6,
+          "label": "Öğle Arası",
+          "start": "12:30",
+          "end": "13:30",
+          "durationMin": 60
+        },
+        {
+          "type": "lesson",
+          "period": 6,
+          "label": "6. DERS",
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 7,
+          "label": "Teneffüs",
+          "start": "14:10",
+          "end": "14:20",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 7,
+          "label": "7. DERS",
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 8,
+          "label": "Teneffüs",
+          "start": "15:00",
+          "end": "15:10",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 8,
+          "label": "8. DERS",
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "3": [
+        {
+          "type": "lesson",
+          "period": 1,
+          "label": "1. DERS",
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 2,
+          "label": "Teneffüs",
+          "start": "09:10",
+          "end": "09:25",
+          "durationMin": 15
+        },
+        {
+          "type": "lesson",
+          "period": 2,
+          "label": "2. DERS",
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 3,
+          "label": "Teneffüs",
+          "start": "10:05",
+          "end": "10:15",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 3,
+          "label": "3. DERS",
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 4,
+          "label": "Teneffüs",
+          "start": "10:55",
+          "end": "11:05",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 4,
+          "label": "4. DERS",
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 5,
+          "label": "Teneffüs",
+          "start": "11:45",
+          "end": "11:50",
+          "durationMin": 5
+        },
+        {
+          "type": "lesson",
+          "period": 5,
+          "label": "5. DERS",
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "type": "lunch",
+          "nextPeriod": 6,
+          "label": "Öğle Arası",
+          "start": "12:30",
+          "end": "13:30",
+          "durationMin": 60
+        },
+        {
+          "type": "lesson",
+          "period": 6,
+          "label": "6. DERS",
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 7,
+          "label": "Teneffüs",
+          "start": "14:10",
+          "end": "14:20",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 7,
+          "label": "7. DERS",
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 8,
+          "label": "Teneffüs",
+          "start": "15:00",
+          "end": "15:10",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 8,
+          "label": "8. DERS",
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "4": [
+        {
+          "type": "lesson",
+          "period": 1,
+          "label": "1. DERS",
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 2,
+          "label": "Teneffüs",
+          "start": "09:10",
+          "end": "09:25",
+          "durationMin": 15
+        },
+        {
+          "type": "lesson",
+          "period": 2,
+          "label": "2. DERS",
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 3,
+          "label": "Teneffüs",
+          "start": "10:05",
+          "end": "10:15",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 3,
+          "label": "3. DERS",
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 4,
+          "label": "Teneffüs",
+          "start": "10:55",
+          "end": "11:05",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 4,
+          "label": "4. DERS",
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 5,
+          "label": "Teneffüs",
+          "start": "11:45",
+          "end": "11:50",
+          "durationMin": 5
+        },
+        {
+          "type": "lesson",
+          "period": 5,
+          "label": "5. DERS",
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "type": "lunch",
+          "nextPeriod": 6,
+          "label": "Öğle Arası",
+          "start": "12:30",
+          "end": "13:30",
+          "durationMin": 60
+        },
+        {
+          "type": "lesson",
+          "period": 6,
+          "label": "6. DERS",
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 7,
+          "label": "Teneffüs",
+          "start": "14:10",
+          "end": "14:20",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 7,
+          "label": "7. DERS",
+          "start": "14:20",
+          "end": "15:00"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 8,
+          "label": "Teneffüs",
+          "start": "15:00",
+          "end": "15:10",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 8,
+          "label": "8. DERS",
+          "start": "15:10",
+          "end": "15:50"
+        }
+      ],
+      "5": [
+        {
+          "type": "lesson",
+          "period": 1,
+          "label": "1. DERS",
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 2,
+          "label": "Teneffüs",
+          "start": "09:10",
+          "end": "09:25",
+          "durationMin": 15
+        },
+        {
+          "type": "lesson",
+          "period": 2,
+          "label": "2. DERS",
+          "start": "09:25",
+          "end": "10:05"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 3,
+          "label": "Teneffüs",
+          "start": "10:05",
+          "end": "10:15",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 3,
+          "label": "3. DERS",
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 4,
+          "label": "Teneffüs",
+          "start": "10:55",
+          "end": "11:05",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 4,
+          "label": "4. DERS",
+          "start": "11:05",
+          "end": "11:45"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 5,
+          "label": "Teneffüs",
+          "start": "11:45",
+          "end": "11:50",
+          "durationMin": 5
+        },
+        {
+          "type": "lesson",
+          "period": 5,
+          "label": "5. DERS",
+          "start": "11:50",
+          "end": "12:30"
+        },
+        {
+          "type": "lunch",
+          "nextPeriod": 6,
+          "label": "Öğle Arası",
+          "start": "12:30",
+          "end": "13:40",
+          "durationMin": 70
+        },
+        {
+          "type": "lesson",
+          "period": 6,
+          "label": "6. DERS",
+          "start": "13:40",
+          "end": "14:20"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 7,
+          "label": "Teneffüs",
+          "start": "14:20",
+          "end": "14:30",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 7,
+          "label": "7. DERS",
+          "start": "14:30",
+          "end": "15:10"
+        },
+        {
+          "type": "recess",
+          "nextPeriod": 8,
+          "label": "Teneffüs",
+          "start": "15:10",
+          "end": "15:20",
+          "durationMin": 10
+        },
+        {
+          "type": "lesson",
+          "period": 8,
+          "label": "8. DERS",
+          "start": "15:20",
+          "end": "16:00"
+        }
+      ]
+    }
+  },
+  "classes": [
+    {
+      "name": "9-A",
+      "grade": 9,
+      "homeroomTeacher": "Ahmet Yılmaz",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 2,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 3,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 4,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 5,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 6,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 7,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 8,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 2,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 3,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 4,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 5,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 6,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 7,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 8,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 2,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 3,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 4,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 5,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 6,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 7,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 8,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 2,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 3,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 4,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 5,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 6,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 7,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 8,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 2,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 3,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 4,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 5,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 6,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 7,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 8,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          }
+        ]
+      }
+    },
+    {
+      "name": "9-B",
+      "grade": 9,
+      "homeroomTeacher": "Ayşe Kaya",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 2,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 3,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 4,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 5,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 6,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 7,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 8,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 2,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 3,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 4,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 5,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 6,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 7,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 8,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 2,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 3,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 4,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 5,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 8,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 2,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 3,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 4,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 5,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 6,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 7,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 8,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 2,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 3,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 4,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 5,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 6,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 7,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 8,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          }
+        ]
+      }
+    },
+    {
+      "name": "9-C",
+      "grade": 9,
+      "homeroomTeacher": "Mehmet Demir",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 2,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 3,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 4,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 5,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 6,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 7,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 8,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 2,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 3,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 4,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 5,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 6,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 7,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 8,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 2,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 3,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 4,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 5,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 6,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 7,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 8,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 2,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 3,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 4,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 5,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 6,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 7,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 8,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 2,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 3,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 4,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 5,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 6,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 7,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 8,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "10-A",
+      "grade": 10,
+      "homeroomTeacher": "Fatma Çelik",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 2,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 3,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 4,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 5,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 6,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 7,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 8,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 2,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 3,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 4,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 5,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 6,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 7,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 8,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 2,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 3,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 4,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 5,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 6,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 7,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 8,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 2,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 3,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 4,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 5,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 6,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 7,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 8,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 2,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 3,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 4,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 5,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 6,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 7,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 8,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          }
+        ]
+      }
+    },
+    {
+      "name": "10-B",
+      "grade": 10,
+      "homeroomTeacher": "Mustafa Şahin",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 2,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 3,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 4,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 5,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 8,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 2,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 3,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 4,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 5,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 6,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 7,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 8,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 2,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 3,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 4,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 5,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 6,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 7,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 8,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 2,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 3,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 4,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 5,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 6,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 7,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 8,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 2,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 3,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 4,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 5,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 8,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          }
+        ]
+      }
+    },
+    {
+      "name": "10-C",
+      "grade": 10,
+      "homeroomTeacher": "Zeynep Arslan",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 2,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 3,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 4,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 5,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 6,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 7,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 8,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 2,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 3,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 4,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 5,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 6,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 7,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 8,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 2,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 3,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 4,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 5,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 6,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 7,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 8,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 2,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 3,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 4,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 5,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 8,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 2,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 3,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 4,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 5,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 6,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 7,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 8,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "11-A",
+      "grade": 11,
+      "homeroomTeacher": "Emre Aydın",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 2,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 3,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 4,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 5,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 6,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 7,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 8,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 2,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 3,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 4,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 5,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 6,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 7,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 8,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 2,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 3,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 4,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 5,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 6,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 7,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 8,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 2,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 3,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 4,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 5,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 6,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 7,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 8,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 2,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 3,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 4,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 5,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 6,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 7,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 8,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          }
+        ]
+      }
+    },
+    {
+      "name": "11-B",
+      "grade": 11,
+      "homeroomTeacher": "Elif Yıldız",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 2,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 3,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 4,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 5,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 6,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 7,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 8,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 2,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 3,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 4,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 5,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 6,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 7,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 8,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 2,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 3,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 4,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 5,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 8,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 2,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 3,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 4,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 5,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 6,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 7,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 8,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 2,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 3,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 4,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 5,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 6,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 7,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 8,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          }
+        ]
+      }
+    },
+    {
+      "name": "11-C",
+      "grade": 11,
+      "homeroomTeacher": "Burak Koç",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 2,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 3,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 4,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 5,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 6,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 7,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 8,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 2,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 3,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 4,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 5,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 6,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 7,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 8,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 2,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 3,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 4,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 5,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 6,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 7,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 8,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 2,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 3,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 4,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 5,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 6,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 7,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 8,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 2,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 3,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 4,
+            "code": "TAR",
+            "subject": "Tarih",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 5,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 6,
+            "code": "FEL",
+            "subject": "Felsefe",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 7,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 8,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "12-A",
+      "grade": 12,
+      "homeroomTeacher": "Selin Öztürk",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 2,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 3,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 4,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 5,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 6,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 7,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 8,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 2,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 3,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 4,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 5,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 6,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          },
+          {
+            "period": 7,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 8,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 2,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 3,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 4,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 5,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 6,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 7,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 8,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 2,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 3,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 4,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 5,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 6,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 7,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 8,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 2,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 3,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 4,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 5,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 6,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 7,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Ayşe Kaya"
+          },
+          {
+            "period": 8,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Mehmet Demir"
+          }
+        ]
+      }
+    },
+    {
+      "name": "12-B",
+      "grade": 12,
+      "homeroomTeacher": "Kemal Aksoy",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 2,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 3,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 4,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 5,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 8,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 2,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 3,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 4,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Kemal Aksoy"
+          },
+          {
+            "period": 5,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 6,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 7,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 8,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Emre Aydın"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 2,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 3,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 4,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Elif Yıldız"
+          },
+          {
+            "period": 5,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 6,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Emre Aydın"
+          },
+          {
+            "period": 7,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 8,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 2,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Deniz Polat"
+          },
+          {
+            "period": 3,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 4,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 5,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 6,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 7,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 8,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 2,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Caner Kurt"
+          },
+          {
+            "period": 3,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 4,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Merve Taş"
+          },
+          {
+            "period": 5,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 8,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Merve Taş"
+          }
+        ]
+      }
+    },
+    {
+      "name": "12-C",
+      "grade": 12,
+      "homeroomTeacher": "Deniz Polat",
+      "days": {
+        "1": [
+          {
+            "period": 1,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 2,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 3,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 4,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 5,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 6,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 7,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 8,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          }
+        ],
+        "2": [
+          {
+            "period": 1,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 2,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 3,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 4,
+            "code": "KİM",
+            "subject": "Kimya",
+            "teacher": "Fatma Çelik"
+          },
+          {
+            "period": 5,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 6,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          },
+          {
+            "period": 7,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 8,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          }
+        ],
+        "3": [
+          {
+            "period": 1,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 2,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 3,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 4,
+            "code": "İNK",
+            "subject": "T.C. İnkılap Tarihi",
+            "teacher": "Mustafa Şahin"
+          },
+          {
+            "period": 5,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 6,
+            "code": "DİN",
+            "subject": "Din Kültürü",
+            "teacher": "Okan Güneş"
+          },
+          {
+            "period": 7,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 8,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          }
+        ],
+        "4": [
+          {
+            "period": 1,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 2,
+            "code": "COĞ",
+            "subject": "Coğrafya",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 3,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 4,
+            "code": "BED",
+            "subject": "Beden Eğitimi",
+            "teacher": "Burak Koç"
+          },
+          {
+            "period": 5,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 6,
+            "code": "REH",
+            "subject": "Rehberlik",
+            "teacher": "Zeynep Arslan"
+          },
+          {
+            "period": 7,
+            "code": "MAT",
+            "subject": "Matematik",
+            "teacher": "Ahmet Yılmaz"
+          },
+          {
+            "period": 8,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          }
+        ],
+        "5": [
+          {
+            "period": 1,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 2,
+            "code": "ALM",
+            "subject": "İkinci Yabancı Dil (Alm)",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 3,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 4,
+            "code": "TDE",
+            "subject": "Türk Dili ve Ed.",
+            "teacher": "Hülya Eren"
+          },
+          {
+            "period": 5,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 6,
+            "code": "FİZ",
+            "subject": "Fizik",
+            "teacher": "Serkan Doğan"
+          },
+          {
+            "period": 7,
+            "code": "BİY",
+            "subject": "Biyoloji",
+            "teacher": "Gamze Özkan"
+          },
+          {
+            "period": 8,
+            "code": "İNG",
+            "subject": "İngilizce",
+            "teacher": "Selin Öztürk"
+          }
+        ]
+      }
+    }
+  ]
+}

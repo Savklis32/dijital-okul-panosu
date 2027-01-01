@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yönetici Paneli — Atatürk Anadolu Lisesi Dijital Pano</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/admin.css" />
+</head>
+<body>
+  <!-- ==================== GİRİŞ EKRANI (PIN KORUMALI) ==================== -->
+  <div class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <div class="login-logos">
+        <div class="login-logo-circle">
+          <img id="loginMebLogo" src="assets/images/meb-logo.png" alt="MEB Logosu" />
+        </div>
+        <div class="login-logo-oval">
+          <img id="loginOkulLogo" src="assets/images/okul-logo.svg" alt="Okul Logosu" />
+        </div>
+      </div>
+
+      <h1 class="login-title">Dijital Pano Yönetici Paneli</h1>
+      <p class="login-subtitle">Atatürk Anadolu Lisesi • Ankara</p>
+
+      <!-- Yanlış Port / Statik Sunucu (HTTP 405 / file://) Uyarısı -->
+      <div class="server-warning-box hidden" id="serverWarningBox" role="alert">
+        <p class="server-warning-title">⚠️ Pano Sunucusu Bağlantısı Gerekli</p>
+        <p class="server-warning-text">
+          Yönetici paneli şu an statik önizleme sunucusundan açıldı. Şifre girişi ve kaydetme için pano sunucusu (port 8080) gereklidir.
+        </p>
+        <a href="http://localhost:8080/admin.html" class="btn btn-primary btn-full">
+          Pano Sunucusunda Aç (http://localhost:8080/admin.html)
+        </a>
+      </div>
+
+      <form class="login-form" id="loginForm">
+        <label class="field-label" for="pinInput">Yönetici PIN Kodu</label>
+        <input
+          type="password"
+          id="pinInput"
+          class="text-input pin-input"
+          placeholder="••••"
+          inputmode="numeric"
+          autocomplete="current-password"
+          required
+        />
+        <p class="login-error hidden" id="loginError"></p>
+        <button type="submit" class="btn btn-primary btn-full" id="loginSubmitBtn">
+          Giriş Yap
+        </button>
+      </form>
+
+      <div class="login-footer">
+        <a href="index.html" target="_blank" rel="noopener" class="link-subtle">← Canlı Dijital Panoyu Görüntüle</a>
+        <span class="footer-sep" aria-hidden="true">•</span>
+        <a href="kilavuz.html" target="_blank" rel="noopener" class="link-guide">📖 Ayrıntılı Kullanım Kılavuzu</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ANA YÖNETİM ARAYÜZÜ ==================== -->
+  <div class="admin-app hidden" id="adminApp">
+    <!-- Sol Sabit Menü (Sidebar) -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mini-logos">
+          <span class="mini-circle"><img id="sidebarMebLogo" src="assets/images/meb-logo.png" alt="MEB" /></span>
+          <span class="mini-oval"><img id="sidebarOkulLogo" src="assets/images/okul-logo.svg" alt="AAL" /></span>
+        </div>
+        <div class="brand-text">
+          <strong>AAL Yönetim</strong>
+          <span>Dijital Okul Panosu</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Yönetim Sekmeleri">
+        <button type="button" class="nav-item active" data-tab="announcements">
+          <span class="nav-icon">📢</span>
+          <span class="nav-label">Duyurular &amp; Afişler</span>
+          <span class="nav-badge" id="navCountAnnouncements">0</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="countdowns">
+          <span class="nav-icon">⏳</span>
+          <span class="nav-label">Geri Sayım Sayaçları</span>
+          <span class="nav-badge" id="navCountCountdowns">0</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="special-days">
+          <span class="nav-icon">📅</span>
+          <span class="nav-label">Belirli Gün ve Haftalar</span>
+          <span class="nav-badge" id="navCountSpecialDays">0</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="ticker">
+          <span class="nav-icon">📰</span>
+          <span class="nav-label">Kayan Yazı Bandı</span>
+          <span class="nav-badge" id="navCountTicker">0</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="excel">
+          <span class="nav-icon">📊</span>
+          <span class="nav-label">Excel &amp; Senkronizasyon</span>
+          <span class="nav-badge" id="navCountExcel">4</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="quotes">
+          <span class="nav-icon">💬</span>
+          <span class="nav-label">Günün Sözleri</span>
+          <span class="nav-badge" id="navCountQuotes">0</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="books">
+          <span class="nav-icon">📚</span>
+          <span class="nav-label">Kitap Tavsiyeleri</span>
+          <span class="nav-badge" id="navCountBooks">0</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="settings">
+          <span class="nav-icon">⚙️</span>
+          <span class="nav-label">Ayarlar &amp; Güvenlik</span>
+        </button>
+
+        <div class="nav-divider" role="separator"></div>
+
+        <a href="kilavuz.html" target="_blank" rel="noopener" class="nav-item nav-item-guide">
+          <span class="nav-icon">📖</span>
+          <span class="nav-label">Kullanım Kılavuzu</span>
+          <span class="nav-ext-icon" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="lan-box">
+          <span class="lan-label">TV / Koridor Ağ Adresi</span>
+          <code class="lan-url" id="sidebarLanUrl">http://localhost:8080</code>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Sağ Ana Çalışma Alanı -->
+    <div class="main-wrapper">
+      <!-- Üst Başlık ve Durum Çubuğu -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <h2 class="topbar-title" id="activeTabTitle">Duyurular &amp; Afişler</h2>
+          <span class="topbar-status" id="lastSavedStatus">Hazır</span>
+        </div>
+
+        <div class="topbar-actions">
+          <a href="kilavuz.html" target="_blank" rel="noopener" class="btn btn-secondary">
+            📖 Kullanım Kılavuzu
+          </a>
+          <a href="index.html" target="_blank" rel="noopener" class="btn btn-outline">
+            ↗ Canlı Panoyu Yeni Sekmede Aç
+          </a>
+          <button type="button" class="btn btn-danger-ghost" id="logoutBtn">
+            Çıkış Yap
+          </button>
+        </div>
+      </header>
+
+      <!-- Kaydırılabilir İçerik Alanı -->
+      <main class="content-area">
+        <!-- ================= SEKME 1: DUYURULAR & AFİŞLER ================= -->
+        <section class="tab-panel active" id="tab-announcements">
+          <div class="panel-grid-2">
+            <!-- Sol Sütun: MEB Web Çekici + Mevcut Duyurular Listesi -->
+            <div class="ann-left-stack">
+              <!-- MEB Okul Web Sitesinden İçerik Çek -->
+              <div class="panel-card meb-import-card">
+                <div class="panel-card-header">
+                  <div>
+                    <h3>🌐 MEB Okul Web Sitesinden İçerik Çek</h3>
+                    <p class="panel-hint">Okulun <code>*.meb.k12.tr</code> Haberler veya Duyurular sayfalarını tarayıp tek tıkla panoya aktarın.</p>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-ghost" id="mebPanelToggleBtn">Gizle</button>
+                </div>
+
+                <div class="meb-import-body" id="mebImportBody">
+                  <div class="meb-quick-bar">
+                    <button type="button" class="btn btn-sm btn-secondary" id="mebScanNewsBtn">📰 Haberleri Tara</button>
+                    <button type="button" class="btn btn-sm btn-secondary" id="mebScanAnnBtn">📣 Duyuruları Tara</button>
+                  </div>
+
+                  <form class="meb-url-row" id="mebListScanForm">
+                    <input
+                      type="url"
+                      id="mebListUrlInput"
+                      class="text-input"
+                      placeholder="https://okul.meb.k12.tr/icerikler/listele_..."
+                      required
+                    />
+                    <button type="submit" class="btn btn-sm btn-primary" id="mebScanSubmitBtn">Tara</button>
+                  </form>
+
+                  <div class="meb-results-list" id="mebScannedList">
+                    <div class="empty-state compact-empty">
+                      Yukarıdaki <strong>Haberleri Tara</strong> veya <strong>Duyuruları Tara</strong> butonuna tıklayarak MEB web sitesindeki güncel içerikleri listeleyebilirsiniz.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mevcut Duyurular Listesi -->
+              <div class="panel-card">
+                <div class="panel-card-header">
+                  <div>
+                    <h3>Yayınlanan Duyurular &amp; Afişler</h3>
+                    <p class="panel-hint">Sırayı ok tuşlarıyla değiştirin, anahtarla anında gizleyip açın.</p>
+                  </div>
+                  <div class="inline-control">
+                    <label for="annDefaultDuration">Varsayılan Süre (sn)</label>
+                    <input type="number" id="annDefaultDuration" class="num-input" min="3" max="120" value="9" />
+                    <button type="button" class="btn btn-sm btn-secondary" id="saveAnnDefaultsBtn">Kaydet</button>
+                  </div>
+                </div>
+
+                <div class="item-list" id="announcementsList"></div>
+              </div>
+            </div>
+
+            <!-- Sağ: Yeni Duyuru / Düzenleme Formu -->
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <h3 id="annFormHeading">Yeni Duyuru / Afiş Ekle</h3>
+                <button type="button" class="btn btn-sm btn-ghost hidden" id="annCancelEditBtn">Vazgeç</button>
+              </div>
+
+              <!-- Tekil MEB Linkinden Otomatik Doldur -->
+              <div class="meb-single-box">
+                <label class="mini-label" for="mebSingleUrlInput">🔗 Tekil MEB Haber / Duyuru Linkinden Otomatik Doldur</label>
+                <div class="meb-url-row">
+                  <input
+                    type="url"
+                    id="mebSingleUrlInput"
+                    class="text-input"
+                    placeholder="https://ornekokul.meb.k12.tr/icerikler/..."
+                  />
+                  <button type="button" class="btn btn-sm btn-secondary" id="mebFetchSingleBtn">Linkten Çek</button>
+                </div>
+              </div>
+
+              <form id="announcementForm" class="admin-form">
+                <input type="hidden" id="annEditId" value="" />
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="annLayout">Düzen Tipi</label>
+                    <select id="annLayout" class="select-input">
+                      <option value="text">Metin Duyurusu (Klasik)</option>
+                      <option value="stacked">Yatay Foto Üstte + Metin Altta (MEB Haber)</option>
+                      <option value="split">Görsel + Metin (Split)</option>
+                      <option value="poster">Tam Afiş (Poster)</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="annCategory">Kategori</label>
+                    <select id="annCategory" class="select-input">
+                      <option value="ONEMLI">ÖNEMLİ (Kırmızı)</option>
+                      <option value="HABER">HABER (Okul Haberi — Mavi)</option>
+                      <option value="ETKINLIK">ETKİNLİK (Turkuaz)</option>
+                      <option value="BASARI">BAŞARI (Zümrüt Yeşili)</option>
+                      <option value="DUYURU">DUYURU (İndigo)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="annTitle">Başlık *</label>
+                  <input type="text" id="annTitle" class="text-input" placeholder="Örn: 1. Dönem Ortak Sınav Takvimi" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="annBody">Açıklama Metni</label>
+                  <textarea id="annBody" class="textarea-input" rows="3" placeholder="Duyuru detaylarını yazın..."></textarea>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="annDateLabel">Tarih Etiketi</label>
+                    <input type="text" id="annDateLabel" class="text-input" placeholder="Örn: 30 Aralık 2026" />
+                  </div>
+                  <div class="form-group">
+                    <label for="annDuration">Ekranda Kalma Süresi (sn)</label>
+                    <input type="number" id="annDuration" class="text-input" min="3" max="120" value="9" />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="annStartDate">Yayın Başlangıç (Opsiyonel)</label>
+                    <input type="date" id="annStartDate" class="text-input" />
+                  </div>
+                  <div class="form-group">
+                    <label for="annEndDate">Yayın Bitiş (Opsiyonel)</label>
+                    <input type="date" id="annEndDate" class="text-input" />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="annMetaTags">Alt Bilgi Etiketleri (virgülle ayırın)</label>
+                  <input type="text" id="annMetaTags" class="text-input" placeholder="Başlangıç: 4 Ocak, Salon Listeleri Katlarda" />
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="annFooterLeft">Sol Alt İmza</label>
+                    <input type="text" id="annFooterLeft" class="text-input" placeholder="Okul İdaresi" />
+                  </div>
+                  <div class="form-group">
+                    <label for="annFooterRight">Sağ Alt Yer / İmza</label>
+                    <input type="text" id="annFooterRight" class="text-input" placeholder="Ankara" />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="annSourceUrl">Kaynak Web Linki (Opsiyonel — MEB Tekrar Kontrolü İçin)</label>
+                  <input
+                    type="url"
+                    id="annSourceUrl"
+                    class="text-input"
+                    placeholder="https://ornekokul.meb.k12.tr/icerikler/..."
+                  />
+                </div>
+
+                <!-- Görsel / Afiş Yükleme ve Galeri -->
+                <div class="poster-section" id="annPosterSection">
+                  <label>Afiş / Görsel (Yatay Haber, Split ve Poster düzenleri için)</label>
+
+                  <div class="dropzone" id="posterDropzone">
+                    <input type="file" id="posterFileInput" accept=".png,.jpg,.jpeg,.webp,.svg" hidden />
+                    <p>Görseli buraya sürükleyip bırakın veya <button type="button" class="link-btn" id="posterBrowseBtn">bilgisayardan seçin</button></p>
+                    <span class="dropzone-note">PNG, JPG, WEBP, SVG • Maksimum 10 MB</span>
+                  </div>
+
+                  <div class="poster-selected-row">
+                    <input type="text" id="annImage" class="text-input" placeholder="assets/images/posters/..." />
+                    <button type="button" class="btn btn-sm btn-ghost" id="clearPosterBtn">Temizle</button>
+                  </div>
+
+                  <div class="poster-preview-box hidden" id="annPosterPreviewBox">
+                    <img id="annPosterPreviewImg" src="" alt="Seçili Afiş Önizleme" />
+                  </div>
+
+                  <div class="poster-gallery-wrap">
+                    <span class="mini-label">Kayıtlı Afişlerden Seç:</span>
+                    <div class="poster-gallery" id="posterGallery"></div>
+                  </div>
+                </div>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" id="annActive" checked />
+                  <span>Bu duyuru aktif olarak panoda yayınlansın</span>
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-full" id="annSubmitBtn">
+                  Duyuruyu Kaydet ve Yayınla
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= SEKME 2: GERİ SAYIM SAYAÇLARI ================= -->
+        <section class="tab-panel" id="tab-countdowns">
+          <div class="panel-card compact-bar">
+            <div class="inline-bar-row">
+              <div class="form-group grow">
+                <label for="cdAcademicYear">Eğitim Yılı Etiketi (Kart Üst Başlığı)</label>
+                <input type="text" id="cdAcademicYear" class="text-input" placeholder="2026 – 2027 Eğitim Yılı" />
+              </div>
+              <button type="button" class="btn btn-secondary" id="saveAcademicYearBtn">Etiketi Kaydet</button>
+            </div>
+          </div>
+
+          <div class="panel-grid-2">
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <div>
+                  <h3>Kayıtlı Geri Sayım Hedefleri</h3>
+                  <p class="panel-hint">Ana ekranda en fazla 3 kart görünür; <strong>Sabit (Pinned)</strong> hedefler her zaman önceliklidir.</p>
+                </div>
+              </div>
+              <div class="item-list" id="countdownsList"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <h3 id="cdFormHeading">Yeni Geri Sayım Ekle</h3>
+                <button type="button" class="btn btn-sm btn-ghost hidden" id="cdCancelEditBtn">Vazgeç</button>
+              </div>
+
+              <form id="countdownForm" class="admin-form">
+                <input type="hidden" id="cdEditId" value="" />
+
+                <div class="form-group">
+                  <label for="cdTitle">Etkinlik / Sınav Başlığı *</label>
+                  <input type="text" id="cdTitle" class="text-input" placeholder="Örn: YKS 2027 (TYT - AYT)" required />
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="cdTargetDate">Hedef Tarih *</label>
+                    <input type="date" id="cdTargetDate" class="text-input" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="cdAccent">Vurgu Rengi</label>
+                    <select id="cdAccent" class="select-input">
+                      <option value="cyan">Turkuaz (Cyan)</option>
+                      <option value="amber">Kehribar (Amber)</option>
+                      <option value="red">Kırmızı (MEB Red)</option>
+                      <option value="emerald">Zümrüt Yeşili (Emerald)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="cdSubtitle">Kısa Açıklama (Opsiyonel)</label>
+                  <input type="text" id="cdSubtitle" class="text-input" placeholder="Örn: Yükseköğretim Kurumları Sınavı" />
+                </div>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" id="cdPinned" />
+                  <span>📌 Ana Ekrana Sabitle (Tarihi gelene kadar 3 kart içinde mutlaka görünsün)</span>
+                </label>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" id="cdActive" checked />
+                  <span>Sayaç aktif olsun</span>
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-full" id="cdSubmitBtn">Sayacı Kaydet</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= SEKME 2B: BELİRLİ GÜN VE HAFTALAR ================= -->
+        <section class="tab-panel" id="tab-special-days">
+          <div class="panel-grid-2">
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <div>
+                  <h3>Kesin Tarihli Belirli Gün ve Haftalar</h3>
+                  <p class="panel-hint">MEB çizelgesindeki sabit takvim tarihli gün/haftalar aya göre sıralanır; her yıl otomatik yenilenir.</p>
+                </div>
+              </div>
+
+              <div class="filter-bar-row">
+                <input
+                  type="search"
+                  id="sdSearchInput"
+                  class="text-input"
+                  placeholder="Başlık ara (ör. Kızılay, Atatürk, Orman)..."
+                />
+                <select id="sdMonthFilter" class="select-input sd-month-select">
+                  <option value="0">Tüm Aylar</option>
+                  <option value="1">Ocak</option>
+                  <option value="2">Şubat</option>
+                  <option value="3">Mart</option>
+                  <option value="4">Nisan</option>
+                  <option value="5">Mayıs</option>
+                  <option value="6">Haziran</option>
+                  <option value="7">Temmuz</option>
+                  <option value="8">Ağustos</option>
+                  <option value="9">Eylül</option>
+                  <option value="10">Ekim</option>
+                  <option value="11">Kasım</option>
+                  <option value="12">Aralık</option>
+                </select>
+              </div>
+
+              <div class="item-list" id="specialDaysList"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <h3 id="sdFormHeading">Yeni Belirli Gün / Hafta Ekle</h3>
+                <button type="button" class="btn btn-sm btn-ghost hidden" id="sdCancelEditBtn">Vazgeç</button>
+              </div>
+
+              <form id="specialDayForm" class="admin-form">
+                <input type="hidden" id="sdEditId" value="" />
+
+                <div class="form-group">
+                  <label for="sdTitle">Gün / Hafta Başlığı *</label>
+                  <input type="text" id="sdTitle" class="text-input" placeholder="Örn: İl Kurtuluş Günü / Okul Kuruluş Günü" required />
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="sdType">Tür</label>
+                    <select id="sdType" class="select-input">
+                      <option value="gun">Belirli Gün (Tek Gün)</option>
+                      <option value="hafta">Belirli Hafta (Tarih Aralığı)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="sdAccent">Vurgu Rengi</label>
+                    <select id="sdAccent" class="select-input">
+                      <option value="red">Kırmızı (Millî Bayram / Anma)</option>
+                      <option value="emerald">Zümrüt Yeşili (Çevre / Sağlık)</option>
+                      <option value="cyan">Turkuaz / Mavi (Eğitim / Kültür)</option>
+                      <option value="amber">Kehribar (Farkındalık / Toplum)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="sdStartMonth">Başlangıç Ayı *</label>
+                    <select id="sdStartMonth" class="select-input" required>
+                      <option value="1">Ocak</option>
+                      <option value="2">Şubat</option>
+                      <option value="3">Mart</option>
+                      <option value="4">Nisan</option>
+                      <option value="5">Mayıs</option>
+                      <option value="6">Haziran</option>
+                      <option value="7">Temmuz</option>
+                      <option value="8">Ağustos</option>
+                      <option value="9">Eylül</option>
+                      <option value="10">Ekim</option>
+                      <option value="11">Kasım</option>
+                      <option value="12">Aralık</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="sdStartDay">Başlangıç Günü *</label>
+                    <input type="number" id="sdStartDay" class="text-input" min="1" max="31" value="1" required />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="sdEndMonth">Bitiş Ayı *</label>
+                    <select id="sdEndMonth" class="select-input" required>
+                      <option value="1">Ocak</option>
+                      <option value="2">Şubat</option>
+                      <option value="3">Mart</option>
+                      <option value="4">Nisan</option>
+                      <option value="5">Mayıs</option>
+                      <option value="6">Haziran</option>
+                      <option value="7">Temmuz</option>
+                      <option value="8">Ağustos</option>
+                      <option value="9">Eylül</option>
+                      <option value="10">Ekim</option>
+                      <option value="11">Kasım</option>
+                      <option value="12">Aralık</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="sdEndDay">Bitiş Günü *</label>
+                    <input type="number" id="sdEndDay" class="text-input" min="1" max="31" value="1" required />
+                  </div>
+                </div>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" id="sdActive" checked />
+                  <span>Bu kayıt aktif olarak panoda gösterilsin</span>
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-full" id="sdSubmitBtn">Kaydet</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= SEKME 3: KAYAN YAZI BANDI ================= -->
+        <section class="tab-panel" id="tab-ticker">
+          <div class="panel-card compact-bar">
+            <div class="inline-bar-row">
+              <div class="form-group grow">
+                <label for="tickerSpeedRange">
+                  Akış Hızı: <strong id="tickerSpeedValue">38</strong> saniye
+                  <span class="muted-inline">(20 sn = Hızlı • 70 sn = Yavaş)</span>
+                </label>
+                <input type="range" id="tickerSpeedRange" min="20" max="70" step="2" value="38" class="range-input" />
+              </div>
+              <button type="button" class="btn btn-secondary" id="saveTickerSpeedBtn">Hızı Kaydet</button>
+            </div>
+          </div>
+
+          <div class="panel-grid-2">
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <div>
+                  <h3>Kayan Duyuru Satırları</h3>
+                  <p class="panel-hint">Vurgulu (altın renkli) öğeler koridorda özellikle dikkat çeker.</p>
+                </div>
+              </div>
+              <div class="item-list" id="tickerList"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <h3 id="tkFormHeading">Yeni Kayan Duyuru Ekle</h3>
+                <button type="button" class="btn btn-sm btn-ghost hidden" id="tkCancelEditBtn">Vazgeç</button>
+              </div>
+
+              <form id="tickerForm" class="admin-form">
+                <input type="hidden" id="tkEditId" value="" />
+
+                <div class="form-group">
+                  <label for="tkText">Duyuru Metni *</label>
+                  <textarea id="tkText" class="textarea-input" rows="4" placeholder="Alt bantta kayacak kısa duyuruyu yazın..." required></textarea>
+                </div>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" id="tkHighlight" />
+                  <span>⭐ Vurgulu (Altın Sarısı) olarak göster</span>
+                </label>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" id="tkActive" checked />
+                  <span>Aktif olarak yayınla</span>
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-full" id="tkSubmitBtn">Kayan Duyuruyu Kaydet</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= SEKME 4: EXCEL & SENKRONİZASYON ================= -->
+        <section class="tab-panel" id="tab-excel">
+          <!-- Canlı Veri Özeti Kartları -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-label">Toplam Öğrenci</span>
+              <strong class="stat-value" id="statStudents">—</strong>
+              <span class="stat-sub" id="statBirthdayClasses">Doğum günü verisi</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Toplam Sınıf</span>
+              <strong class="stat-value" id="statClasses">—</strong>
+              <span class="stat-sub">Haftalık ders programı</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Nöbet Günleri</span>
+              <strong class="stat-value" id="statDutyDays">—</strong>
+              <span class="stat-sub">Pazartesi – Cuma</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Kitap Listesi</span>
+              <strong class="stat-value" id="statBooks">—</strong>
+              <span class="stat-sub" id="statActiveBooks">Günlük kitap önerisi</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Son Güncelleme</span>
+              <strong class="stat-value stat-time" id="statUpdatedAt">—</strong>
+              <span class="stat-sub">JSON senkronizasyon</span>
+            </div>
+          </div>
+
+          <div class="panel-card sync-banner">
+            <div>
+              <h3>Mevcut Excel Klasörlerinden Hızlı Senkronizasyon</h3>
+              <p class="panel-hint">Klasörlere doğrudan yeni Excel dosyası kopyaladıysanız tek tıkla <code>veri_guncelle.py</code> çalıştırabilirsiniz.</p>
+            </div>
+            <button type="button" class="btn btn-primary" id="syncExcelBtn">
+              🔄 Mevcut Excel Dosyalarından Şimdi Güncelle
+            </button>
+          </div>
+
+          <div class="upload-grid-2">
+            <div class="upload-card">
+              <div class="upload-card-head">
+                <span class="upload-icon">📚</span>
+                <div>
+                  <h4>Sınıfların Ders Programı</h4>
+                  <p><code>sinifların ders programi/</code></p>
+                </div>
+              </div>
+              <div class="upload-source-warning" role="note">
+                <span class="warn-icon" aria-hidden="true">⚠️</span>
+                <span>Uyarı: Bilsa Haftalık Ders Dağıtımından Excel olarak indirin.</span>
+              </div>
+              <input type="file" id="excelFileSchedule" accept=".xls,.xlsx,.XLS,.XLSX" class="file-input" />
+              <button type="button" class="btn btn-secondary btn-full excel-upload-btn" data-type="schedule" data-input="excelFileSchedule">
+                Yükle ve Güncelle
+              </button>
+            </div>
+
+            <div class="upload-card">
+              <div class="upload-card-head">
+                <span class="upload-icon">🛡️</span>
+                <div>
+                  <h4>Haftalık Nöbet Çizelgesi</h4>
+                  <p><code>nobet/</code></p>
+                </div>
+              </div>
+              <div class="upload-source-warning" role="note">
+                <span class="warn-icon" aria-hidden="true">⚠️</span>
+                <span>Uyarı: Bilsa Haftalık Ders Dağıtımından Excel olarak indirin.</span>
+              </div>
+              <input type="file" id="excelFileDuties" accept=".xls,.xlsx,.XLS,.XLSX" class="file-input" />
+              <button type="button" class="btn btn-secondary btn-full excel-upload-btn" data-type="duties" data-input="excelFileDuties">
+                Yükle ve Güncelle
+              </button>
+            </div>
+
+            <div class="upload-card">
+              <div class="upload-card-head">
+                <span class="upload-icon">🎂</span>
+                <div>
+                  <h4>e-Okul Doğum Tarihi Listesi</h4>
+                  <p><code>doğum tarihi ve yas/</code></p>
+                </div>
+              </div>
+              <div class="upload-source-warning" role="note">
+                <span class="warn-icon" aria-hidden="true">⚠️</span>
+                <span>Uyarı: e-Okul'dan "Sadece Veri (Excel)" olarak indirin.</span>
+              </div>
+              <input type="file" id="excelFileBirthdays" accept=".xls,.xlsx,.XLS,.XLSX" class="file-input" />
+              <button type="button" class="btn btn-secondary btn-full excel-upload-btn" data-type="birthdays" data-input="excelFileBirthdays">
+                Yükle ve Güncelle
+              </button>
+            </div>
+
+            <div class="upload-card">
+              <div class="upload-card-head">
+                <span class="upload-icon">📖</span>
+                <div>
+                  <h4>Kitap Okuma Listesi</h4>
+                  <p><code>Kitap Listesi/</code></p>
+                </div>
+              </div>
+              <div class="upload-source-warning" role="note">
+                <span class="warn-icon" aria-hidden="true">⚠️</span>
+                <span>Uyarı: Sütunlar Sıra No, Kitap İsmi, Yazar İsmi, Yayınevi şeklinde Excel (.xlsx/.xls) olmalıdır.</span>
+              </div>
+              <input type="file" id="excelFileBooks" accept=".xls,.xlsx,.XLS,.XLSX" class="file-input" />
+              <button type="button" class="btn btn-secondary btn-full excel-upload-btn" data-type="books" data-input="excelFileBooks">
+                Yükle ve Güncelle
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-card-header">
+              <h3>İşlem Günlüğü (veri_guncelle.py Çıktısı)</h3>
+              <span class="panel-hint">Önceki dosyalar otomatik olarak ilgili klasördeki <code>backups/</code> dizinine yedeklenir.</span>
+            </div>
+            <pre class="log-console" id="excelLogConsole">Senkronizasyon bekleniyor...</pre>
+          </div>
+        </section>
+
+        <!-- ================= SEKME 5: GÜNÜN SÖZLERİ ================= -->
+        <section class="tab-panel" id="tab-quotes">
+          <div class="panel-grid-2">
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <div>
+                  <h3>Özdeyiş Havuzu</h3>
+                  <p class="panel-hint">Doğum günü olmayan günlerde her gün sırayla bir özdeyiş yayınlanır.</p>
+                </div>
+              </div>
+              <div class="item-list" id="quotesList"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <h3 id="qtFormHeading">Yeni Özdeyiş Ekle</h3>
+                <button type="button" class="btn btn-sm btn-ghost hidden" id="qtCancelEditBtn">Vazgeç</button>
+              </div>
+
+              <form id="quoteForm" class="admin-form">
+                <input type="hidden" id="qtEditIndex" value="-1" />
+
+                <div class="form-group">
+                  <label for="qtText">Özdeyiş / Söz Metni *</label>
+                  <textarea id="qtText" class="textarea-input" rows="4" placeholder="Örn: Hayatta en hakiki mürşit ilimdir, fendir." required></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label for="qtAuthor">Yazar / Kaynak *</label>
+                  <input type="text" id="qtAuthor" class="text-input" placeholder="Örn: Mustafa Kemal Atatürk" required />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full" id="qtSubmitBtn">Özdeyişi Kaydet</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= SEKME 5B: KİTAP TAVSİYELERİ ================= -->
+        <section class="tab-panel" id="tab-books">
+          <div class="panel-grid-2">
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <div>
+                  <h3>Okul Kitap Okuma Listesi</h3>
+                  <p class="panel-hint">Aktif kitaplar yıl içi gün sırasına göre her gün otomatik olarak sağ üst kartta Nöbetçiler ile dönüşümlü gösterilir.</p>
+                </div>
+              </div>
+
+              <div class="filter-bar-row">
+                <input
+                  type="search"
+                  id="bkSearchInput"
+                  class="text-input"
+                  placeholder="Kitap adı, yazar veya yayınevi ara..."
+                />
+                <select id="bkStatusFilter" class="select-input sd-month-select">
+                  <option value="all">Tüm Kitaplar</option>
+                  <option value="active">Sadece Aktif</option>
+                  <option value="inactive">Sadece Pasif</option>
+                </select>
+              </div>
+
+              <div class="item-list" id="booksList"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <h3 id="bkFormHeading">Yeni Kitap Tavsiyesi Ekle</h3>
+                <button type="button" class="btn btn-sm btn-ghost hidden" id="bkCancelEditBtn">Vazgeç</button>
+              </div>
+
+              <form id="bookForm" class="admin-form">
+                <input type="hidden" id="bkEditId" value="" />
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="bkNo">Sıra No (Opsiyonel)</label>
+                    <input type="number" id="bkNo" class="text-input" min="1" placeholder="Otomatik" />
+                  </div>
+                  <div class="form-group">
+                    <label for="bkPublisher">Yayınevi</label>
+                    <input type="text" id="bkPublisher" class="text-input" placeholder="Örn: Can Yayınları" />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="bkTitle">Kitap İsmi *</label>
+                  <input type="text" id="bkTitle" class="text-input" placeholder="Örn: Simyacı" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="bkAuthor">Yazar İsmi *</label>
+                  <input type="text" id="bkAuthor" class="text-input" placeholder="Örn: Paulo Coelho" required />
+                </div>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" id="bkActive" checked />
+                  <span>Bu kitap tavsiyesi aktif olarak panoda gösterilsin</span>
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-full" id="bkSubmitBtn">Kitabı Kaydet</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= SEKME 6: PANO AYARLARI & GÜVENLİK ================= -->
+        <section class="tab-panel" id="tab-settings">
+          <div class="panel-grid-2">
+            <!-- Genel Pano Ayarları -->
+            <div class="panel-card">
+              <div class="panel-card-header">
+                <div>
+                  <h3>Genel Pano Ayarları</h3>
+                  <p class="panel-hint">Değişiklikler canlı koridor ekranlarına otomatik yenileme ile yansır.</p>
+                </div>
+              </div>
+
+              <form id="settingsForm" class="admin-form">
+                <div class="form-group">
+                  <label for="setSchoolName">Okul Adı</label>
+                  <input type="text" id="setSchoolName" class="text-input" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="setSchoolSubtitle">Alt Başlık (Bakanlık • İl)</label>
+                  <input type="text" id="setSchoolSubtitle" class="text-input" required />
+                </div>
+
+                <div class="form-row-3">
+                  <div class="form-group">
+                    <label for="setCity">Hava Durumu Şehri</label>
+                    <input type="text" id="setCity" class="text-input" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="setLat">Enlem (Lat)</label>
+                    <input type="number" id="setLat" class="text-input" step="0.0001" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="setLon">Boylam (Lon)</label>
+                    <input type="number" id="setLon" class="text-input" step="0.0001" required />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="setLessonSec">Ders Sayfası Geçiş Süresi (sn)</label>
+                    <input type="number" id="setLessonSec" class="text-input" min="4" max="60" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="setRefreshSec">Otomatik Veri Yenileme (sn)</label>
+                    <input type="number" id="setRefreshSec" class="text-input" min="10" max="600" required />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="setQuoteMode">Günün Sözü Gösterim Modu</label>
+                    <select id="setQuoteMode" class="select-input">
+                      <option value="alternate">Doğum Günü ile Dönüşümlü (Her Gün Görünsün)</option>
+                      <option value="fallback">Sadece Doğum Günü Yoksa Göster</option>
+                      <option value="always">Her Zaman Günün Sözü Göster</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="setQuoteSec">Doğum Günü / Söz Dönüşüm Süresi (sn)</label>
+                    <input type="number" id="setQuoteSec" class="text-input" min="4" max="60" value="10" required />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="setSpecialDaysMode">Belirli Gün ve Haftalar Gösterim Modu</label>
+                    <select id="setSpecialDaysMode" class="select-input">
+                      <option value="alternate">Geri Sayım ile Dönüşümlü (Önerilen)</option>
+                      <option value="activeOnly">Sadece Aktif Gün / Hafta Varsa Dönüşsün</option>
+                      <option value="off">Kapalı (Sadece Geri Sayım Göster)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="setSpecialDaysSec">Belirli Günler Dönüşüm Süresi (sn)</label>
+                    <input type="number" id="setSpecialDaysSec" class="text-input" min="4" max="60" value="10" required />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="setBookMode">Bugünün Kitap Tavsiyesi Gösterim Modu</label>
+                    <select id="setBookMode" class="select-input">
+                      <option value="alternate">Nöbetçiler ile Dönüşümlü (Önerilen)</option>
+                      <option value="weekendOnly">Sadece Hafta Sonu Göster</option>
+                      <option value="off">Kapalı (Sadece Nöbetçiler Göster)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="setBookSec">Nöbetçi / Kitap Dönüşüm Süresi (sn)</label>
+                    <input type="number" id="setBookSec" class="text-input" min="4" max="60" value="10" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Pano Görünüm Teması</label>
+                  <div class="theme-picker">
+                    <label class="theme-option">
+                      <input type="radio" name="boardTheme" value="dark" checked />
+                      <div class="theme-option-box theme-preview-dark">
+                        <strong>Koyu Kurumsal Tema</strong>
+                        <span>Gece laciverti • Düşük göz yorgunluğu</span>
+                      </div>
+                    </label>
+                    <label class="theme-option">
+                      <input type="radio" name="boardTheme" value="light" />
+                      <div class="theme-option-box theme-preview-light">
+                        <strong>Açık / Gündüz Teması</strong>
+                        <span>Güneşli koridorlarda yüksek kontrast</span>
+                      </div>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="settings-divider">
+                  <span>MEB Web Sitesi Bağlantıları</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="setMebNewsUrl">MEB Haberler Sayfası URL</label>
+                  <input
+                    type="url"
+                    id="setMebNewsUrl"
+                    class="text-input"
+                    placeholder="https://okul.meb.k12.tr/icerikler/listele_..._Haberler"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="setMebAnnouncementsUrl">MEB Duyurular Sayfası URL</label>
+                  <input
+                    type="url"
+                    id="setMebAnnouncementsUrl"
+                    class="text-input"
+                    placeholder="https://okul.meb.k12.tr/icerikler/listele_..._Duyurular"
+                  />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Ayarları Kaydet</button>
+              </form>
+            </div>
+
+            <!-- Sağ Sütun: Kurumsal Logolar + Yönetici PIN Güvenliği -->
+            <div class="settings-right-stack">
+              <!-- Kurumsal Logolar (MEB & Okul Logosu) -->
+              <div class="panel-card">
+                <div class="panel-card-header">
+                  <div>
+                    <h3>Kurumsal Logolar (MEB &amp; Okul Logosu)</h3>
+                    <p class="panel-hint">Yüklenen yeni logolar önceki logoyu <code>backups/</code> klasörüne yedekler ve panoda anında güncellenir.</p>
+                  </div>
+                </div>
+
+                <div class="logo-manager-grid">
+                  <div class="logo-manager-item">
+                    <div class="logo-preview-circle">
+                      <img id="previewMebLogo" src="assets/images/meb-logo.png" alt="MEB Logosu Önizleme" />
+                    </div>
+                    <div class="logo-manager-meta">
+                      <strong>MEB Logosu</strong>
+                      <span>PNG, JPG, WEBP, SVG • Maks. 5 MB</span>
+                    </div>
+                    <input type="file" id="mebLogoFileInput" accept=".png,.jpg,.jpeg,.webp,.svg" hidden />
+                    <button type="button" class="btn btn-secondary btn-full" id="uploadMebLogoBtn">
+                      Logo Seç &amp; Değiştir
+                    </button>
+                  </div>
+
+                  <div class="logo-manager-item">
+                    <div class="logo-preview-oval">
+                      <img id="previewOkulLogo" src="assets/images/okul-logo.svg" alt="Okul Logosu Önizleme" />
+                    </div>
+                    <div class="logo-manager-meta">
+                      <strong>Okul Logosu</strong>
+                      <span>PNG, JPG, WEBP, SVG • Maks. 5 MB</span>
+                    </div>
+                    <input type="file" id="okulLogoFileInput" accept=".png,.jpg,.jpeg,.webp,.svg" hidden />
+                    <button type="button" class="btn btn-secondary btn-full" id="uploadOkulLogoBtn">
+                      Logo Seç &amp; Değiştir
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Yönetici PIN Değiştirme -->
+              <div class="panel-card">
+                <div class="panel-card-header">
+                  <div>
+                    <h3>Yönetici PIN Güvenliği</h3>
+                    <p class="panel-hint">PIN kodu sunucuda tuzlanmış SHA-256 özeti ile güvenle saklanır.</p>
+                  </div>
+                </div>
+
+                <form id="changePinForm" class="admin-form">
+                  <div class="form-group">
+                    <label for="currentPinInput">Mevcut PIN *</label>
+                    <input type="password" id="currentPinInput" class="text-input" inputmode="numeric" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="newPinInput">Yeni PIN (en az 4 karakter) *</label>
+                    <input type="password" id="newPinInput" class="text-input" inputmode="numeric" minlength="4" maxlength="20" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="confirmPinInput">Yeni PIN (Tekrar) *</label>
+                    <input type="password" id="confirmPinInput" class="text-input" inputmode="numeric" minlength="4" maxlength="20" required />
+                  </div>
+
+                  <button type="submit" class="btn btn-secondary btn-full">🔒 PIN Kodunu Güncelle</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast Bildirim Katmanı -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

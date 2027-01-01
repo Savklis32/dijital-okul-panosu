@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atatürk Anadolu Lisesi — Dijital Pano</title>
+
+  <!-- Kurumsal Tipografi: Plus Jakarta Sans & Inter (Türkçe karakter destekli) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css?v=20270102" />
+</head>
+<body>
+  <!-- Arka Plan Kurumsal Işık Katmanı -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-indigo"></div>
+    <div class="ambient-orb orb-cyan"></div>
+    <div class="ambient-orb orb-amber"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- 16:9 Tam Ekran Kiosk Kabuğu (Overflow Yok) -->
+  <div class="dashboard-shell">
+    <!-- ==================== A) ÜST BAR (HEADER) ==================== -->
+    <header class="top-bar glass-surface">
+      <!-- Sol: Kurumsal Logolar ve Okul Adı -->
+      <div class="brand-zone">
+        <div class="logo-meb-wrap" id="mebLogoWrap" title="T.C. Millî Eğitim Bakanlığı">
+          <img
+            id="mebLogoImg"
+            src="assets/images/meb-logo.png"
+            alt="T.C. Millî Eğitim Bakanlığı Logosu"
+            class="logo-meb"
+          />
+        </div>
+
+        <div class="school-title-wrap">
+          <h1 class="school-name" id="schoolName">ATATÜRK ANADOLU LİSESİ</h1>
+          <p class="school-subtitle" id="schoolSubtitle">
+            T.C. MİLLÎ EĞİTİM BAKANLIĞI <span class="sep">•</span> ANKARA
+          </p>
+        </div>
+
+        <div class="logo-okul-wrap" id="okulLogoWrap" title="Atatürk Anadolu Lisesi">
+          <img
+            id="okulLogoImg"
+            src="assets/images/okul-logo.svg"
+            alt="Atatürk Anadolu Lisesi Logosu"
+            class="logo-okul"
+          />
+        </div>
+      </div>
+
+      <!-- Orta: Akıllı Zil, Ders ve Teneffüs Göstergesi -->
+      <div class="bell-zone" id="bellStatusCard" data-state="lesson" aria-live="polite">
+        <div class="bell-top-row">
+          <div class="bell-status-group">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="bell-badge" id="bellStateBadge">YÜKLENİYOR</span>
+            <span class="bell-range tabular-nums" id="bellTimeRange">--:-- – --:--</span>
+          </div>
+
+          <div class="bell-countdown-group">
+            <span class="bell-countdown-label" id="bellCountdownLabel">Kalan Süre</span>
+            <span class="bell-countdown-value tabular-nums" id="bellCountdownValue">00:00</span>
+          </div>
+        </div>
+
+        <div class="bell-progress-row">
+          <div class="bell-progress-track">
+            <div class="bell-progress-fill" id="bellProgressFill"></div>
+          </div>
+          <span class="bell-subtext" id="bellSubtext">Zil programı hazırlanıyor...</span>
+        </div>
+      </div>
+
+      <!-- Sağ: Hava Durumu, Canlı Saat, Tarih ve Gizli Test Butonu -->
+      <div class="meta-zone">
+        <div class="weather-chip" id="weatherWidget" title="Ankara Canlı Hava Durumu">
+          <span class="weather-icon" id="weatherIcon" aria-hidden="true">
+            <!-- Varsayılan konum/hava ikonu -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <div class="weather-info">
+            <span class="weather-temp tabular-nums" id="weatherTemp"></span>
+            <span class="weather-city" id="weatherCity">Ankara</span>
+          </div>
+        </div>
+
+        <div class="clock-divider" aria-hidden="true"></div>
+
+        <div class="clock-group">
+          <div class="clock-row">
+            <span class="sim-active-pill hidden" id="simActivePill" title="Simülasyon Saati Aktif">TEST</span>
+            <time class="live-clock tabular-nums" id="liveClock">00:00:00</time>
+          </div>
+          <div class="live-date" id="liveDate">-- ---- ----, --------</div>
+        </div>
+
+        <!-- Gizli / Düşük Görünürlüklü Test Saati Simülatör Tetikleyicisi -->
+        <button
+          type="button"
+          class="test-time-trigger"
+          id="testTimeToggleBtn"
+          title="Test Saati Simülasyonu (Farklı ders/teneffüs saatlerini dene)"
+          aria-label="Test Saati Simülasyonu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <polyline points="12 7 12 12 15.5 14"></polyline>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== B) ANA İÇERİK (3 SÜTUNLU BENTO GRID) ==================== -->
+    <main class="bento-main">
+      <!-- SOL SÜTUN (%32): ŞU AN DERSLER -->
+      <section class="col-lessons glass-card" aria-label="Şu An Dersler">
+        <div class="card-header">
+          <div class="card-title-group">
+            <span class="card-icon icon-emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+                <path d="M8 7h6M8 11h8"></path>
+              </svg>
+            </span>
+            <h2 class="card-title" id="lessonsPanelTitle">Şu An Dersler</h2>
+          </div>
+
+          <div class="header-badges">
+            <span class="period-pill tabular-nums" id="lessonsPeriodBadge">3. Ders • 10:15 - 10:55</span>
+            <button
+              type="button"
+              class="page-pill tabular-nums"
+              id="lessonsPageIndicator"
+              title="Sonraki sayfaya geç"
+            >
+              Sayfa 1/3
+            </button>
+          </div>
+        </div>
+
+        <div class="lessons-grid-wrap">
+          <div class="lessons-grid" id="lessonsGrid"></div>
+        </div>
+
+        <div class="lessons-footer-bar">
+          <div class="lessons-page-dots" id="lessonsPageDots"></div>
+          <div class="lessons-cycle-track" aria-hidden="true">
+            <div class="lessons-cycle-fill" id="lessonsCycleFill"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ORTA SÜTUN (%40): DUYURULAR VİTRİNİ (%66) + ÖNEMLİ GÜNLER (%34) -->
+      <div class="col-center">
+        <!-- Üst Blok (%66): Okul Duyuruları & Vitrin -->
+        <section class="card-announcements glass-card" aria-label="Okul Duyuruları ve Vitrin">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="card-icon icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m3 11 18-5v12L3 14v-3z"></path>
+                  <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path>
+                </svg>
+              </span>
+              <h2 class="card-title">Okul Duyuruları &amp; Vitrin</h2>
+            </div>
+
+            <span class="slide-counter tabular-nums" id="slideCounter">1 / 3</span>
+          </div>
+
+          <div class="announcement-stage" id="announcementStage"></div>
+
+          <div class="announcement-controls">
+            <div class="slide-dots" id="slideDots"></div>
+            <div class="slide-progress-track" aria-hidden="true">
+              <div class="slide-progress-fill" id="slideProgressFill"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Alt Blok (%34): Önemli Günler & Geri Sayım / Belirli Gün ve Haftalar -->
+        <section class="card-countdowns glass-card" id="countdownCard" aria-label="Önemli Günler, Geri Sayım ve Belirli Gün ve Haftalar">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="card-icon icon-indigo" id="countdownPanelIcon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </span>
+              <h2 class="card-title" id="countdownPanelTitle">Önemli Günler &amp; Geri Sayım</h2>
+            </div>
+
+            <div class="countdown-header-right">
+              <span class="muted-tag" id="academicYearTag">2026 – 2027 Eğitim Yılı</span>
+              <button
+                type="button"
+                class="mode-switch-pill countdown-mode-switch hidden"
+                id="countdownModeSwitch"
+                title="Önemli Günler ve Belirli Gün ve Haftalar arasında geçiş yap"
+                aria-label="Geri Sayım Görünüm Modunu Değiştir"
+              >
+                <span class="mode-dot active" data-mode="countdown"></span>
+                <span class="mode-dot" data-mode="specialDays"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="countdown-grid" id="countdownGrid"></div>
+        </section>
+      </div>
+
+      <!-- SAĞ SÜTUN (%28): BUGÜNÜN NÖBETÇİLERİ (%58) + İYİ Kİ DOĞDUN (%42) -->
+      <div class="col-right">
+        <!-- Üst Blok (%58): Bugünün Nöbetçileri / Bugünün Kitap Tavsiyesi -->
+        <section class="card-duties glass-card" id="dutyCard" aria-label="Bugünün Nöbetçileri ve Bugünün Kitap Tavsiyesi">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="card-icon icon-sky" id="dutyPanelIcon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <h2 class="card-title" id="dutyPanelTitle">Bugünün Nöbetçileri</h2>
+            </div>
+
+            <div class="duty-header-right">
+              <span class="day-pill" id="dutyDayBadge">Çarşamba</span>
+              <button
+                type="button"
+                class="mode-switch-pill duty-mode-switch hidden"
+                id="dutyModeSwitch"
+                title="Bugünün Nöbetçileri ve Bugünün Kitap Tavsiyesi arasında geçiş yap"
+                aria-label="Nöbetçi ve Kitap Tavsiyesi Görünüm Modunu Değiştir"
+              >
+                <span class="mode-dot active" data-mode="duties"></span>
+                <span class="mode-dot" data-mode="book"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="duty-content-wrap" id="dutyContentWrap">
+            <div class="duty-vp-box">
+              <div class="duty-vp-meta">
+                <span class="duty-vp-badge">NÖBETÇİ MÜDÜR YARDIMCISI</span>
+                <span class="duty-vp-name" id="dutyVpName">—</span>
+              </div>
+              <span class="duty-vp-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+            </div>
+
+            <div class="duty-list" id="dutyList"></div>
+          </div>
+
+          <div class="book-content-wrap hidden" id="bookContentWrap"></div>
+        </section>
+
+        <!-- Alt Blok (%42): Doğum Günü Köşesi / Günün Sözü -->
+        <section class="card-birthdays glass-card birthday-theme" id="birthdayCard" aria-label="Doğum Günü ve Günün Sözü">
+          <div class="birthday-confetti-bg" aria-hidden="true"></div>
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="card-icon icon-amber" id="birthdayPanelIcon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path>
+                  <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"></path>
+                  <path d="M2 21h20"></path>
+                  <path d="M7 8v3M12 8v3M17 8v3"></path>
+                  <path d="M7 4h.01M12 4h.01M17 4h.01"></path>
+                </svg>
+              </span>
+              <h2 class="card-title birthday-title" id="birthdayPanelTitle">İyi Ki Doğdun!</h2>
+            </div>
+
+            <div class="birthday-header-right">
+              <span class="birthday-count-pill tabular-nums" id="birthdayCountBadge">0 Öğrenci</span>
+              <button
+                type="button"
+                class="mode-switch-pill hidden"
+                id="birthdayModeSwitch"
+                title="Doğum Günü ve Günün Sözü arasında geçiş yap"
+                aria-label="Görünüm Modunu Değiştir"
+              >
+                <span class="mode-dot active" data-mode="birthday"></span>
+                <span class="mode-dot" data-mode="quote"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="birthday-list" id="birthdayList"></div>
+
+          <div class="birthday-wish" id="birthdayWish">
+            Okulumuz adına sağlıklı, mutlu ve başarılı bir yaş dileriz!
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ==================== C) ALT BAR (FOOTER) ==================== -->
+    <footer class="bottom-bar glass-surface">
+      <div class="ticker-badge">
+        <span class="ticker-pulse" aria-hidden="true"></span>
+        <span>SON DAKİKA • DUYURU</span>
+      </div>
+
+      <div class="ticker-viewport" aria-label="Kayan Duyuru Bandı">
+        <div class="ticker-track" id="tickerTrack"></div>
+      </div>
+
+      <div class="footer-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="fullscreenBtn"
+          title="Tam Ekran Modunu Aç / Kapat"
+          aria-label="Tam Ekran"
+        >
+          <svg id="fsEnterIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+          </svg>
+          <svg id="fsExitIcon" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="adminBtn"
+          title="Yönetici Paneli"
+          aria-label="Yönetici Paneli"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Gizli Test Saati Simülatörü (Sadece test/önizleme için açılır) -->
+  <div class="test-popover hidden" id="testTimePopover" role="dialog" aria-label="Test Saati ve Tarih Simülatörü">
+    <div class="test-popover-header">
+      <span>Test Saati &amp; Tarih Simülasyonu</span>
+      <button type="button" class="test-close-btn" id="testTimeCloseBtn" aria-label="Kapat">&times;</button>
+    </div>
+
+    <div class="test-presets">
+      <button type="button" class="preset-btn" data-date="2026-12-30" data-time="10:25">30 Aralık (3. Ders)</button>
+      <button type="button" class="preset-btn" data-date="2026-12-29" data-time="10:25">29 Ara (Günün Sözü)</button>
+      <button type="button" class="preset-btn" data-date="2027-01-15" data-time="10:25">15 Oca (Karne BUGÜN)</button>
+      <button type="button" class="preset-btn" data-date="2027-01-20" data-time="10:25">20 Oca (İleri Tarih)</button>
+      <button type="button" class="preset-btn" data-date="2026-12-28" data-time="09:15">Teneffüs (09:15)</button>
+      <button type="button" class="preset-btn" data-date="2027-01-01" data-time="13:35">Cuma Öğle (13:35)</button>
+      <button type="button" class="preset-btn" data-date="2026-12-30" data-time="18:10">Okul Saati Dışı</button>
+      <button type="button" class="preset-btn" data-date="2027-01-02" data-time="11:00">Hafta Sonu (Cmt)</button>
+    </div>
+
+    <form class="test-custom-form" id="testTimeForm">
+      <label class="test-field">
+        <span>Tarih (Gün/Ay)</span>
+        <input type="date" id="testDateInput" value="2026-12-30" required />
+      </label>
+
+      <label class="test-field">
+        <span>Saat</span>
+        <input type="time" id="testTimeInput" value="10:25" required />
+      </label>
+
+      <div class="test-form-actions">
+        <button type="submit" class="btn-apply">Uygula</button>
+        <button type="button" class="btn-reset" id="testTimeResetBtn">Gerçek Saat</button>
+      </div>
+    </form>
+
+    <p class="test-hint">URL: <code>?testTime=10:25&amp;testDay=3</code> veya <code>?testDate=2026-12-30</code></p>
+  </div>
+
+  <!-- Aşama 1 Geçici Mock Verileri (Aşama 2'de gerçek JSON'larla değiştirilecek) -->
+  <script src="assets/js/mock-data.js?v=20270102"></script>
+  <!-- Ana Pano Motoru -->
+  <script src="assets/js/app.js?v=20270102"></script>
+</body>
+</html>

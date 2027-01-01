@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B" />
+      <stop offset="52%" stop-color="#1A245C" />
+      <stop offset="100%" stop-color="#0D2847" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="760" rx="24" fill="url(#bgGrad)" />
+  <rect width="640" height="760" rx="24" fill="url(#glowCyan)" />
+
+  <!-- Dekoratif teknik ızgara -->
+  <g stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="760" />
+    <line x1="160" y1="0" x2="160" y2="760" />
+    <line x1="240" y1="0" x2="240" y2="760" />
+    <line x1="320" y1="0" x2="320" y2="760" />
+    <line x1="400" y1="0" x2="400" y2="760" />
+    <line x1="480" y1="0" x2="480" y2="760" />
+    <line x1="560" y1="0" x2="560" y2="760" />
+    <line x1="0" y1="120" x2="640" y2="120" />
+    <line x1="0" y1="240" x2="640" y2="240" />
+    <line x1="0" y1="360" x2="640" y2="360" />
+    <line x1="0" y1="480" x2="640" y2="480" />
+    <line x1="0" y1="600" x2="640" y2="600" />
+  </g>
+
+  <!-- Üst Kurum Rozeti -->
+  <rect x="130" y="54" width="380" height="44" rx="22" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="320" y="82" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2.2">TÜBİTAK 4006 • AAL</text>
+
+  <!-- Merkez Atom / Bilim İkonu -->
+  <g transform="translate(320, 315)">
+    <circle r="158" fill="#0F172A" fill-opacity="0.42" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="2" />
+    <circle r="126" fill="none" stroke="#818CF8" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="8 8" />
+    <ellipse rx="115" ry="44" fill="none" stroke="#38BDF8" stroke-width="4" transform="rotate(0)" />
+    <ellipse rx="115" ry="44" fill="none" stroke="#818CF8" stroke-width="4" transform="rotate(60)" />
+    <ellipse rx="115" ry="44" fill="none" stroke="#10B981" stroke-width="4" transform="rotate(120)" />
+    <circle r="22" fill="#38BDF8" />
+    <circle r="11" fill="#F8FAFC" />
+    <!-- Yörünge elektronları -->
+    <circle cx="115" cy="0" r="8" fill="#F59E0B" />
+    <circle cx="-57" cy="99" r="8" fill="#10B981" />
+    <circle cx="-57" cy="-99" r="8" fill="#38BDF8" />
+  </g>
+
+  <!-- Başlık Bloğu -->
+  <rect x="90" y="510" width="460" height="4" rx="2" fill="url(#accentLine)" />
+  <text x="320" y="572" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="0.5">BİLİM FUARI</text>
+  <text x="320" y="616" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Araştırma • Tasarım • Yenilik</text>
+
+  <!-- Alt Bilgi Kartı -->
+  <rect x="86" y="654" width="468" height="58" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5" />
+  <text x="320" y="689" text-anchor="middle" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">2026 – 2027 • Proje Başvuruları Açık</text>
+</svg>

@@ -1,0 +1,202 @@
+{
+  "updatedAt": "2027-01-01T18:26:43",
+  "sourceFile": "ornek_nobet_cizelgesi.xlsx",
+  "totalDays": 5,
+  "days": {
+    "1": {
+      "dayName": "Pazartesi",
+      "vicePrincipal": "H. Karahan",
+      "locations": [
+        {
+          "area": "Bahçe",
+          "teachers": [
+            "A. Yılmaz",
+            "E. Aydın"
+          ]
+        },
+        {
+          "area": "Zemin",
+          "teachers": [
+            "A. Kaya",
+            "Z. Arslan"
+          ]
+        },
+        {
+          "area": "1. Kat",
+          "teachers": [
+            "M. Demir"
+          ]
+        },
+        {
+          "area": "2. Kat",
+          "teachers": [
+            "F. Çelik",
+            "B. Koç"
+          ]
+        },
+        {
+          "area": "3. Kat",
+          "teachers": [
+            "M. Şahin"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "dayName": "Salı",
+      "vicePrincipal": "M. Akın",
+      "locations": [
+        {
+          "area": "Bahçe",
+          "teachers": [
+            "E. Yıldız",
+            "S. Doğan"
+          ]
+        },
+        {
+          "area": "Zemin",
+          "teachers": [
+            "S. Öztürk",
+            "H. Eren"
+          ]
+        },
+        {
+          "area": "1. Kat",
+          "teachers": [
+            "K. Aksoy"
+          ]
+        },
+        {
+          "area": "2. Kat",
+          "teachers": [
+            "D. Polat",
+            "M. Taş"
+          ]
+        },
+        {
+          "area": "3. Kat",
+          "teachers": [
+            "C. Kurt"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "dayName": "Çarşamba",
+      "vicePrincipal": "H. Karahan",
+      "locations": [
+        {
+          "area": "Bahçe",
+          "teachers": [
+            "O. Güneş",
+            "B. Koç"
+          ]
+        },
+        {
+          "area": "Zemin",
+          "teachers": [
+            "G. Özkan",
+            "F. Çelik"
+          ]
+        },
+        {
+          "area": "1. Kat",
+          "teachers": [
+            "A. Yılmaz"
+          ]
+        },
+        {
+          "area": "2. Kat",
+          "teachers": [
+            "A. Kaya",
+            "E. Aydın"
+          ]
+        },
+        {
+          "area": "3. Kat",
+          "teachers": [
+            "M. Demir"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "dayName": "Perşembe",
+      "vicePrincipal": "M. Akın",
+      "locations": [
+        {
+          "area": "Bahçe",
+          "teachers": [
+            "M. Şahin",
+            "C. Kurt"
+          ]
+        },
+        {
+          "area": "Zemin",
+          "teachers": [
+            "Z. Arslan",
+            "D. Polat"
+          ]
+        },
+        {
+          "area": "1. Kat",
+          "teachers": [
+            "E. Yıldız"
+          ]
+        },
+        {
+          "area": "2. Kat",
+          "teachers": [
+            "S. Öztürk",
+            "O. Güneş"
+          ]
+        },
+        {
+          "area": "3. Kat",
+          "teachers": [
+            "K. Aksoy"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "dayName": "Cuma",
+      "vicePrincipal": "H. Karahan",
+      "locations": [
+        {
+          "area": "Bahçe",
+          "teachers": [
+            "S. Doğan",
+            "H. Eren"
+          ]
+        },
+        {
+          "area": "Zemin",
+          "teachers": [
+            "M. Taş",
+            "G. Özkan"
+          ]
+        },
+        {
+          "area": "1. Kat",
+          "teachers": [
+            "B. Koç"
+          ]
+        },
+        {
+          "area": "2. Kat",
+          "teachers": [
+            "C. Kurt",
+            "Z. Arslan"
+          ]
+        },
+        {
+          "area": "3. Kat",
+          "teachers": [
+            "E. Aydın"
+          ]
+        }
+      ]
+    }
+  }
+}

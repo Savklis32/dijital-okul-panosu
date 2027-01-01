@@ -1,0 +1,36 @@
+{
+  "updatedAt": "2027-01-01T18:00:00",
+  "speedSec": 40,
+  "items": [
+    {
+      "id": "tk-1",
+      "active": true,
+      "text": "1. Dönem 2. Ortak Yazılı Sınavları 4 Ocak 2027 Pazartesi günü başlayacaktır; tüm öğrencilerimize başarılar dileriz.",
+      "highlight": true
+    },
+    {
+      "id": "tk-2",
+      "active": true,
+      "text": "12. sınıf TYT-AYT deneme sınavı Cuma günü 13:40'ta kendi sınıflarında gerçekleştirilecektir.",
+      "highlight": false
+    },
+    {
+      "id": "tk-3",
+      "active": true,
+      "text": "TÜBİTAK 4006 Bilim Fuarı proje özet formları için son teslim tarihi 12 Ocak Salı günüdür.",
+      "highlight": true
+    },
+    {
+      "id": "tk-4",
+      "active": true,
+      "text": "Z-Kütüphanemiz hafta içi her gün 08:30 – 17:30 saatleri arasında sessiz çalışma alanı olarak öğrencilerimize açıktır.",
+      "highlight": false
+    },
+    {
+      "id": "tk-5",
+      "active": true,
+      "text": "Okul bahçesi ve koridorlarda temizlik ve düzen konusunda hassasiyet gösteren tüm öğrencilerimize teşekkür ederiz.",
+      "highlight": false
+    }
+  ]
+}
